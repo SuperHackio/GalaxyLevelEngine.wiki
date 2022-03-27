@@ -38,7 +38,7 @@ Here is an example of how you need to edit the image in the font:
 ![image](https://user-images.githubusercontent.com/44330283/160262398-01de5b84-b64f-4c36-92b4-14832a3f2d5d.png)
 <br/>
 **Correctly Modified**<br/>
-![image](https://user-images.githubusercontent.com/44330283/160262404-3388c53c-8cf5-40e1-b0ce-d6b7db157955.png)
+![image](https://user-images.githubusercontent.com/44330283/160269326-8a01dc5f-1b0a-481e-b8f3-95eb85eb506f.png)
 <br/>
 ***INCORRECTLY MODIFIED***<br/>
 ![image](https://user-images.githubusercontent.com/44330283/160262465-ee60ea24-1e70-4909-9c8e-e311fb48533a.png)
