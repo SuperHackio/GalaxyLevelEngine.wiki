@@ -72,7 +72,7 @@ There are two special cases built in:
 ## Changing the amount of pages
 ### GLE-V2:
 
-There is a setting in [GameSettings.bcsv](GameSettings) that lets you change the number of pages.<br/>Simply edit the value to change the amount of pages.
+There is a setting in [GameSettings.bcsv](GameSettings) that lets you change the number of pages.<br/>Simply edit the `Param00Int` of **MaxPages** to change the amount of pages.
 <br/>
 <br/>
 Minimum: 1
