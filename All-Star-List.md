@@ -2,7 +2,7 @@ The AllStarList is a feature that lets players track how many stars they have. T
 
 Inside `/ObjectData/SystemData.arc`, is a BCSV under the name `GalaxyOrderList.bcsv`. This is the BCSV that controls how this list works.
 
-# GalaxyOrderList
+## GalaxyOrderList
 
 Each entry represents 1 galaxy.
 
