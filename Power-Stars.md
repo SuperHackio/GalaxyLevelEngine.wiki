@@ -1,8 +1,7 @@
-# Power Stars
 Power Stars in the Galaxy Level Engine have some changes made to them. Namely, how colours work.
 
 
-## Power Star Colours
+# Power Star Colours
 In order to use Power Star Colours, you'll need to add a field to your ScenarioData.bcsv file. The field's name is `PowerStarColor`, and is of type `int32`/`0x00`/`LONG`.
 
 > *Note: The game will not crash if you do not add this field. The powerstars in the level will simply all be the default colour - Yellow*
