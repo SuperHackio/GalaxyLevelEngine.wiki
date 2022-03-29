@@ -4,17 +4,55 @@ This page holds information on changes to existing objects, and details any new 
 This section details new objects added to the game with the Galaxy Level Engine
 
 ## ScenarioSwitch
-This object is the most complex out of all the new ones.
+This object is the most complex out of all the new ones.<br/>
+This object has two different states: *Activated* and *Deactivated*. Which state the object goes into is determined before the level starts.<br/>
+Instances of this object are single use only, but get re-triggered upon loading any map (including reloading the current map).
+> *Note: **THE ORDER THAT YOU PLACE THESE SWITCHES MATTERS** if you want to chain them together. In a Level Editor, all objects are stored in a list or tree, and when the game loads your map file, it reads that list/tree from the top down, meaning that ScenarioSwitch instances higher in the list/tree get activated first. A very useful functionality if you set it up correctly.*
+
+This object requires that a galaxy have a `ZoneInfo.arc` with a `ScenarioSwitch.bcsv` file inside the `csv` folder on the archive root. If it is not present, the game will either Crash or Freeze.
+
+| Property | Name | Description |
+| :---: | --- | --- |
+| Obj_Arg0 | Check Index | The index inside `ZoneInfo.arc/Stage/csv/ScenarioSwitch.bcsv` to use for checking game progress.<br/>For more information, see [Progress Checking](Progress-Checking). |
+| Obj_Arg1 | No *Deactivated* state | If set, the *Deactivated* state is not triggered.<br/>**-1** = Use *Deactivated* state. (Default)<br/>**0** = Disable *Deactivated* state. |
+| SW_A | Switch A | Optional. The switch to turn ON when the check passes, or OFF if it fails (and Obj_Arg1 is not set). |
+| SW_B | Switch B | Optional. The switch to turn OFF when the check passes, or ON if it fails (and Obj_Arg1 is not set). |
+
+### Activated State
+The *Activated* state will occur if the check succeeds.<br/>
+**SW_A** is turned ON.<br/>
+**SW_B** is turned OFF.
+> *Note: When **SW_B** turns off, it *actually* turns it off. It doesn't just "do nothing". If it is already on, it will be turned off again.*
+
+### Deactivated State
+If not disabled by **Obj_Arg1**, the *deactivated* state will occur if the check fails.<br/>
+**SW_A** is turned OFF.<br/>
+**SW_B** is turned ON.
+> *Note: When **SW_A** turns off, it *actually* turns it off. It doesn't just "do nothing". If it is already on, it will be turned off again.*
 
 ## DemoSwitch
+Does literally nothing... on it's own, that is...<br/>
+This object is for you to use during Cutscenes (aka Demos) so that you can activate switches.<br/>
+Maybe the most basic of the new objects.
 
 ## MiniComet
 This is purely to let users have a demo object that can be used to tell the player that comets have been unlocked.<br/>
 Has no collision, no Obj Args, etc. You can likely change the model and animations that go with it yourself.
 
 ## RestartArea
+This area was actually somewhat ported from SMG. It's essentially just an area that acts as an invisible checkpoint.
+
+| Property | Name | Description |
+| :---: | --- | --- |
+| Obj_Arg0 | Respawn ID | The Start ID to respawn Mario at. Local to the zone it's placed in. |
 
 ## GalaxyInfoArea
+This area will display a galaxy's info banner. This layout used to be used for the worldmap, but is now delegated to an area.<br/>
+Also has functionality for displaying a message when a galaxy is locked (based on the same conditions defined by the index. See below.)
+
+| Property | Name | Description |
+| :---: | --- | --- |
+| Obj_Arg0 | Index | The index into the [GalaxyOrderList](All-Star-List#GalaxyOrderList) to reference. **Required**<br/>The entry will determine if the banner shows up or if it needs to display a special locked galaxy message. The default message is "You need X Power Stars" (Where X is replaced with the **PowerStarNum**). You can override this message by adding a MSBT label in `LocalizeData/<Language>/MessageData/SystemMessage.arc/SystemMessage/GalaxyName.msbt`. The format of the label for locked galaxies is `GalaxyName_UnknownGalaxy_<GalaxyName>`. For example, `GalaxyName_UnknownGalaxy_IslandFleetGalaxy`. The default messages are: `GalaxyName_1UnknownGalaxy` (You need 1 Star) and `GalaxyName_UnknownGalaxy` (You need X Stars). |
 
 ---
 
@@ -24,10 +62,10 @@ Has no collision, no Obj Args, etc. You can likely change the model and animatio
 See [Power Stars](Power-Stars).
 
 ## BenefitItemObj
+Edited this to restore the ability for 1-UP mushrooms to move along paths. Nintendo tried to remove it, but left all the code for it intact. Nice!
 
 ## EarthenPipe
-
-## GliBird
+Very minor fix to update the colour of the pipe before the [Hubworld Events](Hubworlds#Events) begin.
 
 ## MameMuimuiScorer
 Four new Obj Args were added to allow further customization of Ice Skating minigames. There is also a new BCSV file called `RemapList.bcsv`. The `Sequence.bcsv` file has also been updated!
@@ -46,9 +84,12 @@ This BCSV is unchanged from the game and contains positions for gummits to spawn
 > *Note: These positions are **RELATIVE** to the object's location in the zone*
 
 ### Sequence.bcsv
-GLE-V2 added a new field to this BCSV
+GLE-V2 added a new field to this BCSV called **Time**. This field defines how long the Gummit sequence will stay out for before changing. If the player defeats all non-spiky Gummits before this timer runs out, the current sequence ends prematurely, and the next one starts.<br/>The very last BCSV entry has a different use for this field, however. It can be one of two options:
+1. Define which BCSV Entry to loop back to
+2. Be set to **-1** so the minigame ends early.
 
 ### RemapList.bcsv
+This list was hardcoded in the vanilla game. It basically defines how to randomize the positions of the Gummits. The BCSV Field is a repeatable field, with the name format of **Pattern%d**, starting at **Pattern1**, then going **Pattern2**. etc. The more you add, the more variations the game will pick. The amount of BCSV Entries should be equal to the amount of Gummit positions, and the value in each cell is the position index to remap to.
 
 ## PlayAttackMan
 No longer requires a PowerStarAppearObj in order to function.
