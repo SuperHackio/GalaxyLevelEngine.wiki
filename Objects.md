@@ -112,9 +112,6 @@ Now registers his message to demos.
 ## KinopioBank
 Now registers his message to demos. I also removed something unused(?) about him needing a child Kinopio object? I have no idea what that was all about but he works perfectly fine without it soooo...
 
-## KinopioPostman (Removed)
-**KinopioPostman is not functional in the GLE.** There are no plans to restore the mail system.
-
 ## Peach
 Fixed a graphical issue where during Hubworld events, her parasol would be visible inside her body.
 
@@ -170,3 +167,13 @@ Two new Obj Args were added to allow further customization of Bowling minigames.
 | Obj_Arg0 | Target Score | The score the player has to beat in order to complete the minigame.<br/>Default: 5000 |
 | Obj_Arg7 | PowerStarID | The Power Star Id that this object belongs to. **Required**.<br/>This setting allows multiple bowling challenges in the same galaxy. |
 
+
+---
+
+# Broken Objects
+
+## Meister
+Lubba is currently not functional in the GLE. This may be fixed in a later update, but no guarantees.
+
+## KinopioPostman
+KinopioPostman is not functional in the GLE. There are no plans to restore the mail system.
