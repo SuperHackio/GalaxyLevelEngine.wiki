@@ -8,3 +8,5 @@ There are a couple of different ways to play as Luigi:
 
 ### Luigi as an NPC
 Luigi can also be used as an NPC, however, the object `LuigiIntrusively` does not spawn. Use `LuigiTalkNpc` instead.<br/>As an added bonus, Luigi's messages can be registered to cutscenes now.
+
+> *Note: LuigiTalkNpc needs a SW_APPEAR in order to spawn.*
