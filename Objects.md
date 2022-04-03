@@ -77,7 +77,7 @@ Four new Obj Args were added to allow further customization of Ice Skating minig
 | Obj_Arg2 | Level | Indicates which file in ObjectData to use. For example, set this to 1 to use `ObjectData/MameMuimuiScorerLv1.arc`, set to 2 to use `ObjectData/MameMuimuiScorerLv2.arc`, etc. **Required**<br/>This setting lets you have more than just 2 unique sets of Gummit sequences. |
 | Obj_Arg7 | PowerStarID | The Power Star Id that this object belongs to. **Required**.<br/>This setting allows multiple ice skating challenges in the same galaxy. |
 
-A GLE ready `MameMuimuiScorerLv1.arc` is available for download. [Click Here](https://github.com/SuperHackio/404) to download it. (Link will work after GLE-V2 releases.)
+A GLE ready `MameMuimuiScorerLv1.arc` is available for download. [Click Here](Template-Files#MameMuimuiScorer) to download it.
 
 ### PositionList.bcsv
 This BCSV is unchanged from the game and contains positions for gummits to spawn.
