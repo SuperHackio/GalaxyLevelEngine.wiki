@@ -1,5 +1,5 @@
-Todo:
-
+Stages are normal levels that you've come to know and love. Stage Mode is the least changed of the three Game States.
+This article will explain changes that apply to all stage files regardless of what mode you're using, as Stage Mode is the base mode.
 
 # Scenario.arc
 
