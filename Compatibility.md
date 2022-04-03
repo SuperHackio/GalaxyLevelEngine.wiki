@@ -1,9 +1,7 @@
-# Compatibility
-
-Below are sections regarding other hacks, or engines.
+Below are sections regarding other modifications to SMG2 that have compatibility with the Galaxy Level Engine.
 
 
-## Super Mario Galaxy 2 Project Template
+# Super Mario Galaxy 2 Project Template
 The GLE is compatible with the SMG2 Project Template, up to "The [redacted] update".<br/>
 There are some things to keep in mind though:
 - The GLE files overwrite PT files where applicable.
