@@ -24,13 +24,70 @@ This BCSV has been completely re-written. Below is a table of fields and their p
 
 > *Note: This BCSV supports full progress checks. Read [Progress Checking](Progress-Checking) for more information on what fields can be added.*
 
-A template BCSV can be downloaded [here](Template-Files#GalaxyInfo).
+An empty template BCSV can be downloaded [here](Template-Files#GalaxyInfo).
 
 
 # Map.arc
 
 ## ChangeSceneListInfo
+This BCSV existed in all files in the original SMG2, but the GLE replaces the file with it's own version of it for use with the SceneChangeArea area object, and a few other locations.
+
+| Name | Data Type | Description |
+| --- | :---: | --- |
+| GalaxyName | STRING | The internal name of the Galaxy to warp to.<br/>Example: `IslandFleetGalaxy` |
+| ScenarioNo | INT32 | The scenario to warp to. **-1** will take you to the Scenario Select. |
+| ZoneName | STRING | The name of the zone to spawn mario in.<br/>Leave blank for the main zone. |
+| MarioNo | INT32 | The StartID to spawn mario at.<br/>**WARNING**: The game will crash with an SRR0 of `8045BFD4` if the spawn point doesn't exist! |
+| Player | INT32 | The player to switch to.<br/>**-1** = Do not switch.<br/>**0** = Force change to Mario.<br/>**1** = Force change to Luigi.<br/>**2** = Switch (Mario changes to Luigi, and vise versa). |
+| ResultPathId | INT16 | The value to set PathID -2 to.<br/>If you give an object Path ID -2, the value set will be the Path ID that -2 uses. |
+| EntryPathId | INT16 | The value to set PathID -3 to.<br/>If you give an object Path ID -3, the value set will be the Path ID that -3 uses. |
+
+An empty template BCSV can be downloaded [here](Template-Files#ChangeSceneListInfo).
+
 
 ## ScenarioSettings
+This file contains scenario specific settings for a galaxy. This used to be contained inside `ObjectData/SystemDataTable.arc` and used to apply to the entire game, but this has been changed as of GLE-V2.
+
+| Name | Data Type | Description |
+| --- | :---: | --- |
+| ScenarioNo | INT32 | The Scenario this row of settings applies to. Set to **-1** to make it apply to all scenarios (unless there's another entry with a specific scenario to override with). |
+
+### Available Settings
+Here is a list of settings and a description of what they do. Each setting is a BCSV Field (not BCSV Entry) with a Data Type of `BYTE`.
+| Setting | Type | Description |
+| --- | --- | --- |
+| NoStarChance | ON/OFF | If set, the star that belongs to that scenario won't change the music when spawning in. |
+| PlayAttackMan | ON/OFF | If set, the game will know that the scenario should display the High Score on the Scenario Select. |
+| ScoreAttack | ON/OFF | If set, the game will create an internal SceneObj for use with Score Attack missions. |
+| RaceId | ID | The Race ID. Needs to be greater than 0 if you want to use it. |
+| RaceTutorial | ON/OFF | If set, the Fluzzard Tutorial will work properly. |
+| ManualPurpleCoin | ON/OFF | If set, the game will not automatically spawn a Power Star when you collect 100 purple coins. Use this if you want to have an NPC (Gearmo's are the only NPC that can do this) spawn the star. |
+| NoStopClock | ON/OFF | If set, the timer during Comet missions will continue ticking down even after the star has spawned. This includes after collecting 100 purple coins! |
+| NoPause | ON/OFF | If set, disables pausing completely. |
+| NoPauseReturn | ON/OFF | If set, the "Return to Map" button will be replaced with "Save and Quit" |
+| NoPauseExit | ON/OFF | If set, the pause menu will only display a "Back" button. |
+| StoryLayout | ON/OFF | If set, the Storyboard Layout that was used in the vanilla game's prologue will appear. |
+
+An empty template BCSV can be downloaded [here](Template-Files#ScenarioSettings).
 
 ## StageInfo
+Re-written for GLE-V2, this file decides where to warp you in a few different cases.<br/>
+This file is in every map file, but not required. If a Zone doesn't have one, the main Galaxy's will be used instead.
+
+| Name | Data Type | Description |
+| --- | :---: | --- |
+| Type | STRING | See the [Available Warps](#Available-Warps) table below. |
+| ScenarioNo | INT32 | The Scenario this row applies to.<br/>Set to **-1** to make it apply to all scenarios (unless there's another entry with a specific scenario to override with). |
+| Param00Int | INT32 | Index into the [ChangeSceneListInfo](#ChangeSceneListInfo) file. |
+
+### Available Warps
+
+| Name | Trigger | Default Behaviour |
+| --- | --- | --- |
+| OnExit | Pressing "Return to Map" in the Pause Menu.<br/>Pressing "Back" in the Scenario Select. | Return you to the previous galaxy at the last spawn point you had (including respawn point). |
+| OnDeath | Dying in any way. | Vanilla game behaviour - respawn Mario at the last checkpoint. |
+| OnGameOver | Game Over-ing. | Will re-load the file at your last [Save Point](SavePointList). |
+| OnStarGet | Getting any star. | Return you to the previous galaxy at the last spawn point you had (including respawn point). |
+> *Note: OnStarGet will pick which entry to use based on which star you get. If you get Star 1, it will use the OnStarGet for star 1 (if applicable), and if you set Star 4, it will use OnStarGet for star 4 (if applicable).*
+
+A pre-made BCSV with *OnExit* and *OnStarGet* can be found [Here](Template-Files#StageInfo).
