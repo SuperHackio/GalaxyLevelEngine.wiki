@@ -19,14 +19,14 @@ There are two different types of Save Points, "Local" and "Global".
 
 To save at a local save point, the player and BCSV must meet the following conditions:
 - The GalaxyName must match the current stage name.
-- The ScenarioNo must match the current scenario. [Why can't I use -1?](##why-cant-i-use--1)
+- The ScenarioNo must match the current scenario. [Why can't I use -1?](#why-cant-i-use--1)
 - The ZoneName must match the name of the zone that the current respawn point is located in.
 - The MarioNo must match the ID of the start position the current respawn point is set to.
 - The `EntireLevelFlag` must be disabled (set to 0).
 
 To save at a global save point, the player and BCSV must meet the following conditions:
 - The GalaxyName must match the current stage name.
-- The ScenarioNo must match the current scenario. [Why can't I use -1?](##why-cant-i-use--1)
+- The ScenarioNo must match the current scenario. [Why can't I use -1?](#why-cant-i-use--1)
 - The `EntireLevelFlag` must be enabled (set to 1).
 
 If none of the above conditions are met based on each type, then the Save Point is **not updated**. The previous Save Point will remain in the file instead.<br/>**The game will still save normally otherwise** so you don't need to fear it not saving at all.
