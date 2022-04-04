@@ -11,10 +11,10 @@ Pick the guide that best suits what you're looking for.
 # Starting a New Project
 So you want to start a new project eh?
 
-The first thing you want to do, is download the current GLE version's base files. You can find them on the [Releases page](../Releases).
+The first thing you want to do, is download the current GLE version's base files. You can find them on the [Releases page](../releases).
 
 
 # Converting an Existing Project
 So you want to convert an existing project eh?
 
-The first thing you want to do, is download the current GLE version's base files. You can find them on the [Releases page](../Releases).
+The first thing you want to do, is download the current GLE version's base files. You can find them on the [Releases page](../releases).
