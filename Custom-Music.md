@@ -91,7 +91,7 @@ Your Slowdown music should now play for as long as the switch is activated.
 ## BgmChangeArea
 This setup is for galaxies like Freezeflame and Shiverburn where the music changes when you reach certain points in the galaxy. Those "certain points" are handled by *BgmChangeArea*s. To setup the ast, follow these steps:
 1. Make a custom AST file with Yoshi drums on the second AST channel (Wav Channel 3 [Left Ear] and Wav Channel 4 [Right ear])
-2. Inside TrackControl.bcsv, set your song's **MuteType** to `6`, and the **ChangeType** to `3`.
+2. Inside TrackControl.bcsv, set your song's **MuteType** to `5`, and the **ChangeType** to `0`.
 3. Inside StageBgmInfo.bcsv (`/AudioRes/Info/StageBgmInfo.arc`), set the song's **ChangeBgmState%d** to `2` for the galaxy using the music. (Very likely that **ChangeBgmStage0** is the field you're looking for)
 4. Place down some *BgmChangeArea*s and set them up the same as they are in Shiverburn Galaxy (`KachikochiLavaGalaxy`).
 
