@@ -20,6 +20,18 @@ So you want to convert an existing project eh?
 
 The first thing you want to do, is download the current GLE version's base files. You can find them on the [Releases page](../releases).
 
+
+
+### Converting a Galaxy from vanilla SMG2 to GLE-V2
+
+1. [Register the galaxy to ScenarioData](#How-to-Register-a-Galaxy)
+2. Open the galaxy's Map.arc and delete the files inside `jmp/List` (don't delete the folder itself).
+3. Add into the `jmp/List` folder, a new [ChangeSceneListInfo](Stages#ChangeSceneListInfo), a new [ScenarioSettings](Stages#ScenarioSettings), and a new [StageInfo](Stages#StageInfo).
+4. Save the Map.arc file
+5. Open the galaxy's Scenario.arc and replace the "GalaxyInfo.bcsv" file with a new [GalaxyInfo.bcsv](Stages#GalaxyInfoBCSV) file.
+6. Save the Scenario.arc file.
+
+
 # Updating a Project
 So you want to update the GLE version of your project, eh?
 
@@ -29,3 +41,16 @@ Please select which GLE version you currently have:
 
 ## Updating to GLE-V2
 Todo...
+
+
+
+
+---
+
+# Individual Tutorials
+This section covers common setup tasks that are shared between all the above tutorials.
+
+### How to Register a Galaxy
+To register a galaxy, simply add a new `.reg` file inside the new `ScenarioData` folder.<br/>It should simply be `<GalaxyName>.reg`.<br/>Example: `IslandFleetGalaxy.reg`
+
+### How to finish a guide
