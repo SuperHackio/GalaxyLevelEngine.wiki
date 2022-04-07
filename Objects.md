@@ -129,7 +129,7 @@ Okay this is just a modification to `MapObjActorUtil::setupInitInfoTypical((MapO
 This area was given a complete overhaul in the GLE.
 | Property | Name | Description |
 | :---: | --- | --- |
-| Obj_Arg0 | [ChangeSceneListInfo](Stages#changescenelistinfo) Index | The index into the **ZONE**'s [ChangeSceneListInfo](Stages#changescenelistinfo). If you place this in a zone, it will use the [ChangeSceneListInfo](Stages#changescenelistinfo)of that zone, not of the main galaxy. |
+| Obj_Arg0 | [ChangeSceneListInfo](Stages#changescenelistinfo) Index | The index into the **ZONE**'s [ChangeSceneListInfo](Stages#changescenelistinfo). If you place this in a zone, it will use the [ChangeSceneListInfo](Stages#changescenelistinfo) of that zone, not of the main galaxy. |
 | Obj_Arg1 | Enable Screen Capture? | Enables/Disables the capturing of the screen. May not be available depending on the chosen wipe.<br/>**-1** = Screen Capture enabled<br/>**0** = Screen Capture disabled |
 | Obj_Arg2 | Wipe Type | Wipe Type <br/>**-1** = Fade to White<br/>**0** = Fade to Black<br/>**1** = Circle<br/>**2** = Mario head<br/>**3** = Bowser (Does not support Screen Capture)<br/>**4** = Game Over (Does not support Screen Capture) |
 | Obj_Arg3 | Wipe Time | The amount of time in frames that the wipe will be active for. |
