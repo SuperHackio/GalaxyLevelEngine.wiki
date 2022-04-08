@@ -5,7 +5,7 @@ This is a full template galaxy for you to use with the Galaxy Level Engine.
 
 | GLE Version |  |
 | :---: | --- |
-| GLE-V2 | **[Download](<LINK>)** |
+| GLE-V2 | **[Download](https://github.com/SuperHackio/GalaxyLevelEngine/files/8454652/TemplateGalaxy.zip)** |
 | GLE-V1 | **[Download](https://github.com/SuperHackio/GalaxyLevelEngine/files/7795435/TemplateGalaxy.zip)** |
 
 ## ScenarioData
