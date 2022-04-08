@@ -3,7 +3,7 @@ New in GLE-V2, GameSettings.bcsv resides inside `ObjectData/SystemData.arc`, and
 | Name | Data Field | Description |
 | --- | :---: | --- |
 | PlayerLeft | Param00Int | Sets the amount of lives that the player starts the file with.<br/>This value is also what the game will set your live count to when you Game Over.<br/> *Note: Because I added this setting, your live count will also be saved in your save file.* |
-| {REDACTED} | Data | Enables/Disables the use of the {REDACTED}.<br/>If {REDACTED} is disabled, it will not be loaded into memory.<br/>Set **Data** to `o` for "Enable" and `x` for "Disable". (Recommended value: `o`.) |
+| [LoadIcon](LoadIcon) | Data | Enables/Disables the use of the Load Icon.<br/>If LoadIcon is disabled, it will not be loaded into memory.<br/>Set **Data** to `o` for "Enable" and `x` for "Disable". (Recommended value: `o`.) |
 | Player | Data | Determines which character you start save files with.<br/>Set **Data** to `Mario` to start as Mario, and `Luigi` to start as [Luigi](Using-Luigi).
 | AllCompleteMessage | Data | Enables/Disables the message that gets sent to your Wii Message Board upon 100% completion of a file.<br/>Set **Data** to `o` for "Enable" and `x` for "Disable". (Recommended value: `o`.) |
 | StarColorStart | Param00Int | Defines the start point for the GLE to find which character in the font is which [Power Star Colour](Power-Stars#power-star-colours).
