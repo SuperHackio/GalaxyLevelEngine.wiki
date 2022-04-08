@@ -1,3 +1,5 @@
-Welcome to the GalaxyLevelEngine wiki!
+Welcome to the Galaxy Level Engine wiki!
 
-> Important note: This version of the wiki may contain information for GLE versions that have not yet been released. Please have patience, as if there's something on here in regards to an update, then it's likely gonna release soon!
+If you are looking to get started with the Galaxy Level Engine, please visit the [Setup Guide](Setup_Guide)
+
+Aside from that, the wiki contains information on pretty much every GLE feature. Look to the right sidebar to find what you're looking for!
