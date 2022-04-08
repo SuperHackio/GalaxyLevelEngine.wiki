@@ -1,5 +1,3 @@
-# Creating a new Galaxy
-
 Creating a new galaxy for the GLE is really easy.
 
 You can download a template galaxy for use with the GLE [on this page](Template-Files). This guide will teach you how to customize them to your liking.
