@@ -30,3 +30,40 @@ Next comes the process of Creating a New Galaxy, which you can read about [here]
 
 And that's pretty much it! You're all setup. You can take a look at the topics on the right for information on how to use other aspects of the GLE.<br/>
 It is recommended that you first setup the [SavePointList](SavePointList) to start with.
+
+# Making a Riivolution XML
+Below is a GLE Ready XML for you to use. The code is not included so I don't have to update this constantly.
+
+Replace `[Your Hack Name]` with the name of your hack, properly englished.<br/>
+Replace `[yourhackname]` with the name of your hack, but all lower case and with no spaces<br/>
+Replace `[YourHackName]` with the name of your hack's root folder on the SD card. Usually this is just the name if you hack, properly capitalized, but with no spaces.
+```xml
+<wiidisc version="1">
+  <id game="SB4">
+    <region type="E"/>
+    <region type="P"/>
+    <region type="J"/>
+  </id>
+  <options>
+    <section name="[Your Hack Name]">
+      <option name="Enabled">
+        <choice name="Enabled">
+          <patch id="[yourhackname]" />
+        </choice>
+      </option>
+    </section>
+  </options>
+  <patch id="[yourhackname]" root="/[YourHackName]">
+    <folder external="AudioRes" disc="/AudioRes" create="true"/>
+    <folder external="LayoutData" disc="/LayoutData" create="true"/>
+    <folder external="LocalizeData" disc="/LocalizeData" create="true"/>
+    <folder external="ObjectData" disc="/ObjectData" create="true"/>
+    <folder external="ParticleData" disc="/ParticleData" create="true"/>
+    <folder external="ScenarioData" disc="/ScenarioData" create="true"/>
+    <folder external="StageData" disc="/StageData" create="true"/>
+    <folder external="SystemData" disc="/SystemData" create="true"/>
+    <!-- Paste the GLE code in the space below this comment -->
+
+  </patch>
+</wiidisc>
+```
