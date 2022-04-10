@@ -8,6 +8,12 @@ This is a full template galaxy for you to use with the Galaxy Level Engine.
 | GLE-V2 | **[Download](https://github.com/SuperHackio/GalaxyLevelEngine/files/8454652/TemplateGalaxy.zip)** |
 | GLE-V1 | **[Download](https://github.com/SuperHackio/GalaxyLevelEngine/files/7795435/TemplateGalaxy.zip)** |
 
+## New Hubworld Template
+This is a full template galaxy that you can use as a [Hubworld](Hubworlds) in the Galaxy Level Engine.
+
+[Download (GLE-V2)](https://github.com/SuperHackio/GalaxyLevelEngine/files/8459696/TemplateHubworldGalaxy.zip)
+
+
 ## ScenarioData
 An empty BCSV with the new **PowerStarColor** BCSV field.<br/>Currently belongs to "TemplateGalaxy", so you'll need to change the last field to match the name of the galaxy you want.<br/>Alternatively, you can also rename the main zone using [Scenaristar](https://github.com/SuperHackio/Scenaristar).
 
