@@ -53,7 +53,8 @@ This file contains scenario specific settings for a galaxy. This used to be cont
 | ScenarioNo | INT32 | The Scenario this row of settings applies to. Set to **-1** to make it apply to all scenarios (unless there's another entry with a specific scenario to override with). |
 
 ### Available Settings
-Here is a list of settings and a description of what they do. Each setting is a BCSV Field (not BCSV Entry) with a Data Type of `BYTE`.
+Here is a list of settings and a description of what they do. Each setting is a BCSV Field (not BCSV Entry) with a Data Type of `BYTE`.<br/>
+ON/OFF means that you use `0` for OFF, and `1` for ON.
 | Setting | Type | Description |
 | --- | --- | --- |
 | NoStarChance | ON/OFF | If set, the star that belongs to that scenario won't change the music when spawning in. |
