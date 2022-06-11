@@ -2,6 +2,7 @@ Creating a new galaxy for the GLE is really easy.
 
 You can download a template galaxy for use with the GLE [on this page](Template-Files). This guide will teach you how to customize them to your liking.
 
+>*Note: The maximum amount of levels is 65 before you run into memory crashes.*
 
 ### Giving your galaxy a name
 The name "TemplateGalaxy" isn't very appealing, so lets change it!
