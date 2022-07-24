@@ -37,7 +37,7 @@ This BCSV existed in all files in the original SMG2, but the GLE replaces the fi
 | GalaxyName | STRING | The internal name of the Galaxy to warp to.<br/>Example: `IslandFleetGalaxy` |
 | ScenarioNo | INT32 | The scenario to warp to. **-1** will take you to the Scenario Select. |
 | ZoneName | STRING | The name of the zone to spawn mario in.<br/>Leave blank for the main zone. |
-| MarioNo | INT32 | The StartID to spawn mario at.<br/>**WARNING**: The game will crash with an SRR0 of `8045BFD4` if the spawn point doesn't exist! |
+| MarioNo | INT32 | The StartID to spawn mario at.<br/>**WARNING**: The game will crash with an SRR0 of `8045BFD4` (Alternatively, SRR0 is `00000000` as an ISI Exception, with the first LR Save value being `8045C338`) if the spawn point is invalid or missing! |
 | Player | INT32 | The player to switch to.<br/>**-1** = Do not switch.<br/>**0** = Force change to Mario.<br/>**1** = Force change to Luigi.<br/>**2** = Switch (Mario changes to Luigi, and vise versa). |
 | ResultPathId | INT16 | The value to set PathID -2 to.<br/>If you give an object Path ID -2, the value set will be the Path ID that -2 uses. |
 | EntryPathId | INT16 | The value to set PathID -3 to.<br/>If you give an object Path ID -3, the value set will be the Path ID that -3 uses. |
