@@ -1,4 +1,5 @@
 [[images/Banner.png]]
+# Galaxy Level Engine Wiki
 
   * [Home](home)
   * [Installation](getting-started)
