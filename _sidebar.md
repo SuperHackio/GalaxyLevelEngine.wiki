@@ -1,10 +1,10 @@
-  * [Home]()
-  * [Installation]()
+  * [Home](home)
+  * [Installation](getting-started)
+
   <details>
-  <summary>
-  * [Usage]()
-  </summary>
-    * [Tutorial]()
+  <summary><a href="game-settings">GameSettings.bcsv</a></summary>
+    * [Tutorial](home)
 </details>
-  * [Roadmap]()
+  * [Roadmap](home)
+
 
