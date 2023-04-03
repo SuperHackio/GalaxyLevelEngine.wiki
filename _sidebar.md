@@ -1,3 +1,5 @@
+[[images/Banner.png]]
+
   * [Home](home)
   * [Installation](getting-started)
 
