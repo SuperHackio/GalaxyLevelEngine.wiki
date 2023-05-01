@@ -1,4 +1,4 @@
-[[images/Banner.png]]
+[[_Resources/Banner.png]]
 # [Galaxy Level Engine Wiki](home)
 
 > Note: This custom sidebar is for content not yet finished. Please use the above "Pages" dropdown for now.
@@ -68,12 +68,12 @@
 
 - [Stages](Normal-Stage)
 - [Non-Stages](Non-Stage)
-- [Hubworlds](Hubworld)
+- [Hubworlds](Hubworld-Stage)
 - *Scenario*
   - [GalaxyInfo](GalaxyInfo)
   - [ScenarioData](ScenarioData)
 - *Map*
-  - [ChangeSceneListInfo](Scene-Changing)
+  - [ChangeSceneListInfo](ChangeSceneListInfo)
   - [ScenarioSettings](ScenarioSettings)
   - [StageInfo](StageInfo)
 - *???*

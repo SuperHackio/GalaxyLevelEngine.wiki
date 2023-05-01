@@ -3,7 +3,7 @@ In the Galaxy Level Engine, there are many things that can undergo progress chec
 # BCSV Fields
 ### PowerStarNum
 Returns TRUE if you have a power star count greater than, or equal to, the value in the field.<br/>
-Set to 0 to essentially ignore this check. (This works because the default power star count is 0)
+Set to 0 to essentially ignore this check. (0 >= 0 => TRUE)
 
 ---
 
@@ -92,6 +92,6 @@ Start by checking to see if a BCSV field under the name **FlagName1** exists. If
 | ScenarioSettings | Inside a Map.arc, inside `jmp/List`.<br/>If it does not exist, you may create it. | Decides if the row of settings are applied or not. |
 | GalaxyInfo.bcsv | Inside a Scenario.arc. | Decides of the given value is applied or not |
 | HubworldEventDataTable.bcsv | Inside *ObjectData/SystemData.arc*. | Decides if the event can be played or not. |
-| GalaxyOrderList.bcsv | Inside *ObjectData/SystemData.arc*. | Decides if the galaxy shows up on the All Star List or not. |
+| GalaxyOrderList.bcsv | Inside *ObjectData/SystemData.arc*. | Decides if the galaxy shows up on the All Star List or not.<br/>---<br/>(GLE-V3+) Decides when the All Star List pages unlock. |
 | ScenarioSwitch.bcsv | Inside a ZoneInfo.arc, inside the csv folder. | Decides if the ScenarioSwitch object will have it's TRUE case triggered. |
 | SavePointList.bcsv | Inside *ObjectData/SystemData.arc*. | Decides if the save point is active or not.<br/>This is only used for determining if you can save here or not at a given time.<br/>If you have set your save point to a de-activated save point, you will still load at the deactivated save point. |

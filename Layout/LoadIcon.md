@@ -24,11 +24,13 @@ The loading icon can be disabled completely via [GameSettings.bcsv](Game-Setting
 The Wait animation will continue playing even if the Disappear animation was triggered (if the Disappear animation is setup correctly).
 
 # Pre-made Layouts
-Here are some additional layouts that you can download and use in your own project. [Download them here](https://github.com/SuperHackio/GalaxyLevelEngine/files/9845858/GLE-Load-Icons.zip), previews below:
+Below are some pre-made LoadIcons if you would like something other than the Default Launch Star.
 
 ### (Default) Launch Star
 The default LoadIcon that you get when you install the Galaxy Level Engine.<br/>
-![LaunchStar](https://user-images.githubusercontent.com/44330283/197377522-4478c998-90b1-4eab-b1b8-e4f3bc93ec9f.gif)
+[[_Resources/LoadIcon/Default_Spinning_Launch_ Star/WebAnim.gif]]
+
+[[_Resources/LoadIcon/Default_Spinning_Launch_ Star/LoadIcon.arc]]
 
 
 ### 8-Bit Mario Walking
