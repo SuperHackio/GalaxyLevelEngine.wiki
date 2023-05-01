@@ -23,35 +23,35 @@ The loading icon can be disabled completely via [GameSettings.bcsv](Game-Setting
 
 The Wait animation will continue playing even if the Disappear animation was triggered (if the Disappear animation is setup correctly).
 
+
 # Pre-made Layouts
 Below are some pre-made LoadIcons if you would like something other than the Default Launch Star.
 
 ### (Default) Launch Star
-The default LoadIcon that you get when you install the Galaxy Level Engine.<br/>
+The default LoadIcon that you get when you install the Galaxy Level Engine.<br/>[Download](_Resources/LoadIcon/Default_Spinning_Launch_Star/LoadIcon.arc)<br/>
 ![Spinning Launch Star](_Resources/LoadIcon/Default_Spinning_Launch_Star/WebAnim.gif)
-
-[Download](_Resources/LoadIcon/Default_Spinning_Launch_Star/LoadIcon.arc)
 
 
 ### 8-Bit Mario Walking
-An animation of Mario walking from Super Mario Bros. on the NES.<br/>
-![8BitMario](https://user-images.githubusercontent.com/44330283/197377528-15e22fe7-40cb-4204-b7a8-8680d456c219.gif)
+An animation of Mario walking from Super Mario Bros. on the NES.<br/>[Download](_Resources/LoadIcon/8_Bit_Mario_Walking/LoadIcon.arc)<br/>
+![8BitMario](_Resources/LoadIcon/8_Bit_Mario_Walking/WebAnim.gif)
+
 
 ### SMG Save Icon (Big)
-The icon used when saving the game in Super Mario Galaxy (scaled up).<br/>
-![SMGSaveBig](https://user-images.githubusercontent.com/44330283/197377564-f6c4bf98-df42-4c1e-99d3-97c4aeb458ce.gif)
+The icon used when saving the game in Super Mario Galaxy (scaled up).<br/>[Download](_Resources/LoadIcon/SMG_Save_Icon_Big/LoadIcon.arc)<br/>
+![SMGSaveBig](_Resources/LoadIcon/SMG_Save_Icon_Big/WebAnim.gif)
 
 
 ### SMG Save Icon (Small)
-The icon used when saving the game in Super Mario Galaxy. This one is at the same size as it is in that game.<br/>
-![SMGSaveSmall](https://user-images.githubusercontent.com/44330283/197377566-5b7a980b-25d6-46af-9265-b21348f61eb3.gif)
+The icon used when saving the game in Super Mario Galaxy. This one is at the same size as it is in that game.<br/>[Download](_Resources/LoadIcon/SMG_Save_Icon_Small/LoadIcon.arc)<br/>
+![SMGSaveSmall](_Resources/LoadIcon/SMG_Save_Icon_Small/WebAnim.gif)
 
 
 ### Spinning Power Star (30fps)
-A spinning Power Star. Spins slowly.<br/>
-![PowerStar30](https://user-images.githubusercontent.com/44330283/197377568-e4fd9b2e-4f73-4718-af2e-f28520d04cd5.gif)
+A spinning Power Star. Spins slowly.<br/>[Download](_Resources/LoadIcon/Spinning_Power_Star_30fps/LoadIcon.arc)<br/>
+![PowerStar30](_Resources/LoadIcon/Spinning_Power_Star_30fps/WebAnim.gif)
 
 
 ### Spinning Power Star (60fps)
-A spinning Power Star. Spins quickly.<br/>
-![PowerStar60](https://user-images.githubusercontent.com/44330283/197377569-52c681a1-c5f4-49be-91f6-1a94589222ee.gif)
+A spinning Power Star. Spins quickly.<br/>[Download](_Resources/LoadIcon/Spinning_Power_Star_60fps/LoadIcon.arc)<br/>
+![PowerStar60](_Resources/LoadIcon/Spinning_Power_Star_60fps/WebAnim.gif)
