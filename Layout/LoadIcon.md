@@ -30,7 +30,7 @@ Below are some pre-made LoadIcons if you would like something other than the Def
 The default LoadIcon that you get when you install the Galaxy Level Engine.<br/>
 [[_Resources/LoadIcon/Default_Spinning_Launch_Star/WebAnim.gif]]
 
-[[_Resources/LoadIcon/Default_Spinning_Launch_Star/LoadIcon.arc]]
+[Download](_Resources/LoadIcon/Default_Spinning_Launch_Star/LoadIcon.arc)
 
 
 ### 8-Bit Mario Walking
