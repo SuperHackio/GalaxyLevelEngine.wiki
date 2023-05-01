@@ -18,6 +18,7 @@ The loading layout is triggered when the following conditions are met:
 - A System Wipe is active and filling the screen
 - The player hasn't died. (If you die in a stage, the loading icon won't appear when reloading the stage)
 - The stage being loaded takes a while (meaning stages that load really quickly won't display the layout at all, or if timed correctly, the Disappear animation only will play).
+- The player entered a [QuickWarpArea](QuickWarpArea) that has the LoadIcon setting enabled.
 
 The loading icon can be disabled completely via [GameSettings.bcsv](Game-Settings)
 
