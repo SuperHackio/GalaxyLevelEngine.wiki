@@ -7,6 +7,14 @@ Set to 0 to essentially ignore this check. (0 >= 0 => TRUE)
 
 ---
 
+### TicoCoinNum
+Returns TRUE if you have a total Comet Medal count greater than, or equal to, the value in the field.<br/>
+Set to 0 to essentially ignore this check. (0 >= 0 => TRUE)
+
+> *Only available GLE-V3 onwards*
+
+---
+
 ### FlagName%d
 A repeatable field. See [Repeatable Fields](#Repeatable-Fields) for more information.
 
