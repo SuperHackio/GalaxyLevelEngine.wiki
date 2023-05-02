@@ -76,8 +76,8 @@
   - [ChangeSceneListInfo](ChangeSceneListInfo)
   - [ScenarioSettings](ScenarioSettings)
   - [StageInfo](StageInfo)
-- *???*
-  - ["AH"](https://github.com/SuperHackio/GalaxyLevelEngine/issues/70)
+- *UseResource*
+  - [Archive Hotswapping](ArchiveHotswapping)
 - *ZoneInfo*
   - [NPCAnimeFunc](NPC#ZoneInfo-BCSV)
   - [ScenarioSwitch](ScenarioSwitch#ZoneInfo-BCSV)
@@ -108,7 +108,7 @@
 ---
 
 ### [Template Hack Walkthroughs](Template-Hack-Walkthrough)
-- [GLE-V2](Template-Hack-Walkthrough#GLE-V2)
-- [GLE-V3](Template-Hack-Walkthrough#GLE-V3)
+- [GLE-V2](Template-Hack-Walkthrough-GLE-V2)
+- [GLE-V3](Template-Hack-Walkthrough-GLE-V3)
 
 
