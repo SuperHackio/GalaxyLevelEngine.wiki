@@ -77,7 +77,7 @@
   - [ScenarioSettings](ScenarioSettings)
   - [StageInfo](StageInfo)
 - *UseResource*
-  - [Archive Hotswapping](ArchiveHotswapping)
+  - [Archive Hotswapping](Archive-Hotswapping)
 - *ZoneInfo*
   - [NPCAnimeFunc](NPC#ZoneInfo-BCSV)
   - [ScenarioSwitch](ScenarioSwitch#ZoneInfo-BCSV)
