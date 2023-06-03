@@ -2,7 +2,7 @@ Below are sections regarding other modifications to SMG2 that have compatibility
 
 
 # Super Mario Galaxy 2 Project Template
-The GLE is compatible with the [SMG2 Project Template](https://github.com/SunakazeKun), up to "The [redacted] update".<br/>
+The GLE is compatible with the [SMG2 Project Template](https://github.com/SunakazeKun/SMG2-Project-Template), up to "Summer update".<br/>
 There are some things to keep in mind though:
 - The GLE files overwrite PT files where applicable.
 - The Project Template's Power Star Color system does not do anything, as the GLE expects star colours to be handled by a different field in ScenarioData.bcsv. See [Power Stars](Power-Stars) for more information.
@@ -15,7 +15,7 @@ The GLE even enhances some of the objects that the SMG2 Project Template adds.
 ---
 
 # Syati
-The GLE is compatible with code generated with [Syati](https://github.com/shibbo/Syati), **but only if you avoid changing anything that the GLE touches**.
+The GLE is compatible with code generated with [Syati](https://github.com/SunakazeKun/Syati), **but only if you avoid changing anything that the GLE touches**.
 
 The space used for the Syati loader is not used by the GLE, so there is no need to worry about that.
 
