@@ -54,7 +54,60 @@ These MSBF nodes are used to perform actions. The table below details each optio
 | HOOK | 0xFCCC| If chosen, this event will always auto-complete itself right away, **EXCEPT** when external code has hooked into this.<br/>Replace CCC with whatever value the hooked code expects.<br/>You may want to use the first C as a "function type" and the other 2 C's as a "function parameter" in the external code. |
 
 ### Animations
+These MSBF nodes are used to trigger animations within the NPC that uses them.
+
+**Using this requires a BCSV inside ZoneInfo called `NPCAnimeFunc.bcsv`**.<br/>You can download a pre-made BCSV [here](_Resources/GameTemplates/NPCAnimeFunc.bcsv).
 
 ### Affected NPCs
+This table details how NPCs were affected by this GLE feature set.
+> *Note: The names used are the internal class names, not the object names. This means that if you don't see an NPC here, it uses one of the classes in this table. (Example: `BigSignBoard` uses `SignBoard`)*
+
+**Legend:**
+- `Default` = The behaviour is hardcoded and not changed by GLE.
+- `GLE Global` = The behaviour has been replaced with the GLE's global function.
+- `GLE Global+` = The original behaviour still exists, but has the GLE global function added on top of it.
+- `N/A` = There is no behaviour for the function in this NPC.
+- `XXXXX` = See the "Other Information" column.
+
+| NPC Name | Branch Function | Event Function | Animation Function | Other Information |
+| --- | --- | --- | --- | --- |
+| BombHeiRed | GLE Global | GLE Global | GLE Global | This NPC uses all the GLE Global functions |
+| Caretaker | GLE Global | GLE Global | GLE Global | The original functions were **completely replaced**<br/>You will have to use the functionality provided by the [GLE Global Branch Function](#Branches), the [GLE Global Event Function](#Events), and the [GLE Global Animation Function](#Animations) |
+| CaretakerHunter | GLE Global+ | GLE Global+ | GLE Global | The GLE Global functions have been added to the original behaviour |
+| Dreamer | N/A | Default | N/A | This NPC remains unchanged by GLE |
+| SuperDreamer | N/A | Default | N/A | This NPC remains unchanged by GLE |
+| GliBirdNpc | N/A | N/A | N/A | This NPC cannot be talked to |
+| HoneyBee | GLE Global | GLE Global | GLE Global | This NPC uses all the GLE Global functions |
+| HoneyQueen | GLE Global | GLE Global | GLE Global | This NPC uses all the GLE Global functions |
+| Kinopio | GLE Global | GLE Global | GLE Global | This NPC uses all the GLE Global functions |
+| KinopioBank | GLE Global+ | GLE Global+ | N/A | The GLE Global functions have been added to the original behaviour |
+| KinopioPostman | XXXXX | XXXXX | XXXXX | This NPC has been removed and cannot be used |
+| KoopaNpc | N/A | N/A | N/A | This NPC cannot be talked to |
+| LuigiTalkNpc | GLE Global | GLE Global+ | GLE Global | The Event Functionality has been kept from the original game, and the GLE Global function has been added in addition |
+| MameMuimuiAttackMan | Default | Default | GLE Global | The animations now use the [GLE's Global Animation Function](#Animations) |
+| Meister | GLE Global | GLE Global | GLE Global | This NPC uses all the GLE Global functions<br/>It's worth noting that none of the special behaviour from the original game are here, as this object was completely re-implemented |
+| Moc | GLE Global | GLE Global | GLE Global | This NPC uses all the GLE Global functions |
+| Monte | GLE Global | GLE Global | GLE Global | This NPC uses all the GLE Global functions<br/>It's worth noting that at Scene Start, the model will remain in a T-pose. |
+| Peach | GLE Global | GLE Global | GLE Global | This NPC uses all the GLE Global functions<br/>In addition, the Parasol was fixed to not be visible at Scene Start. |
+| Penguin | GLE Global | GLE Global | GLE Global | This NPC uses all the GLE Global functions |
+| PenguinCoach | GLE Global | GLE Global | GLE Global | This NPC uses all the GLE Global functions |
+| PenguinMaster | GLE Global | GLE Global | GLE Global | This NPC uses all the GLE Global functions |
+| Pichan | GLE Global+ | GLE Global+ | GLE Global | The animations now use the [GLE's Global Animation Function](#Animations)<br/>The Branch and Event functions of the original game are still intact, and have the GLE Global functionality added. |
+| PichanRacer | Default | Default | GLE Global | The animations now use the [GLE's Global Animation Function](#Animations) |
+| PlayAttackMan | GLE Global | GLE Global | GLE Global | This NPC uses all the GLE Global functions |
+| Rabbit | GLE Global | GLE Global | GLE Global | This NPC uses all the GLE Global functions |
+| Rosetta | GLE Global | GLE Global | GLE Global | This NPC uses all the GLE Global functions<br/>Due to some leftover code, this NPC can spawn a star using the [GLE's Global Event Function](#Events) |
+| ScoreAttackMan | Default | Default | GLE Global | The animations now use the [GLE's Global Animation Function](#Animations) |
+| Signboard | GLE Global | GLE Global | GLE Global | This NPC uses all the GLE Global functions |
+| Tico | GLE Global | GLE Global+ | N/A | The original event function was kept intact, even though it's useless. |
+| TicoBaby | N/A | N/A | N/A | This NPC cannot be talked to |
+| TicoBig | GLE Global | GLE Global | GLE Global | This NPC uses all the GLE Global functions |
+| TicoFatCoin | Default | Default | N/A | See [TicoFatCoin](TicoFatCoin) |
+| TicoFatStarPiece | N/A | Default | N/A | This NPC is broken and cannot be used |
+| TicoRail | N/A | N/A | N/A | This NPC cannot be talked to |
+| TicoShop | Default | Default | N/A | This NPC remains unchanged by GLE |
+| TicoShopDice | Default | Default | N/A | This NPC remains unchanged by GLE |
+| TogepinAttackMan | Default | Default | GLE Global | The animations now use the [GLE's Global Animation Function](#Animations) |
+| TrickRabbit | N/A | N/A | N/A | This NPC remains unchanged by GLE |
 
 ## Other Changes
