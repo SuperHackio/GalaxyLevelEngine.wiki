@@ -75,7 +75,7 @@ This table details how NPCs were affected by this GLE feature set.
 | Caretaker | GLE Global | GLE Global | GLE Global | The original functions were **completely replaced**<br/>You will have to use the functionality provided by the [GLE Global Branch Function](#Branches), the [GLE Global Event Function](#Events), and the [GLE Global Animation Function](#Animations) |
 | CaretakerHunter | GLE Global+ | GLE Global+ | GLE Global | The GLE Global functions have been added to the original behaviour |
 | Dreamer | N/A | Default | N/A | This NPC remains unchanged by GLE |
-| SuperDreamer | N/A | Default | N/A | This NPC remains unchanged by GLE |
+| SuperDreamer | N/A | Default | N/A | There is a new Obj Arg 7 which determines which stars will be turned bronze when you use this guide (this allows for multiple guides in one level) |
 | GliBirdNpc | N/A | N/A | N/A | This NPC cannot be talked to |
 | HoneyBee | GLE Global | GLE Global | GLE Global | This NPC uses all the GLE Global functions |
 | HoneyQueen | GLE Global | GLE Global | GLE Global | This NPC uses all the GLE Global functions |
@@ -110,4 +110,8 @@ This table details how NPCs were affected by this GLE feature set.
 | TogepinAttackMan | Default | Default | GLE Global | The animations now use the [GLE's Global Animation Function](#Animations) |
 | TrickRabbit | N/A | N/A | N/A | This NPC remains unchanged by GLE |
 
-## Other Changes
+
+#### Caretaker
+Gearmos have had all specific MSBF functionality removed (it was overwritten by the global functions since it was the largest set of functions)
+However, all the functionality that the gearmo would've had, is present in the Global Flow Function set.
+> *Note: As this is the case, you will need to replace the vanilla MSBF nodes completely, else the game will crash or freeze... Or softlock.*

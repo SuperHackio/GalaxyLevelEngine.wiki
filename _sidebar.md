@@ -51,13 +51,13 @@
   - [SceneChangeArea](SceneChangeArea)
   - [StaffRollDemoObj](StaffRollDemoObj)
   - [SuperSpinDriver](SuperSpinDriver)
+  - [TicoFatCoin](TicoFatCoin)
   - [TicoCoin](TicoCoin)
   - [TogepinScorer](TogepinScorer)
   - *[All NPC Changes](NPC)*
     - [Caretaker](NPC#Caretaker)
-    - [LuigiTalkNpc](NPC#LuigiTalkNPC)
-    - [SuperDreamer](NPC#SuperDreamer)
-    - [Message Flows](NPC#Message-Flows)
+    - [SuperDreamer](NPC#Affected-NPCs)
+    - [Message Flows](NPC#MSBF)
 
 - [Removed Objects](Removed-Objects-List)
 
