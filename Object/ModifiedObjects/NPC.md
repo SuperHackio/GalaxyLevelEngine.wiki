@@ -72,10 +72,10 @@ This table details how NPCs were affected by this GLE feature set.
 | NPC Name | Branch Function | Event Function | Animation Function | Other Information |
 | --- | --- | --- | --- | --- |
 | BombHeiRed | GLE Global | GLE Global | GLE Global | This NPC uses all the GLE Global functions |
-| Caretaker | GLE Global | GLE Global | GLE Global | The original functions were **completely replaced**<br/>You will have to use the functionality provided by the [GLE Global Branch Function](#Branches), the [GLE Global Event Function](#Events), and the [GLE Global Animation Function](#Animations) |
+| [Caretaker](#Caretaker) | GLE Global | GLE Global | GLE Global | The original functions were **completely replaced**<br/>You will have to use the functionality provided by the [GLE Global Branch Function](#Branches), the [GLE Global Event Function](#Events), and the [GLE Global Animation Function](#Animations) |
 | CaretakerHunter | GLE Global+ | GLE Global+ | GLE Global | The GLE Global functions have been added to the original behaviour |
 | Dreamer | N/A | Default | N/A | This NPC remains unchanged by GLE |
-| SuperDreamer | N/A | Default | N/A | There is a new Obj Arg 7 which determines which stars will be turned bronze when you use this guide (this allows for multiple guides in one level) |
+| [SuperDreamer](#SuperDreamer) | N/A | Default | N/A | There is a new Obj Arg 7 which determines which stars will be turned bronze when you use this guide (this allows for multiple guides in one level) |
 | GliBirdNpc | N/A | N/A | N/A | This NPC cannot be talked to |
 | HoneyBee | GLE Global | GLE Global | GLE Global | This NPC uses all the GLE Global functions |
 | HoneyQueen | GLE Global | GLE Global | GLE Global | This NPC uses all the GLE Global functions |
@@ -83,7 +83,7 @@ This table details how NPCs were affected by this GLE feature set.
 | KinopioBank | GLE Global+ | GLE Global+ | N/A | The GLE Global functions have been added to the original behaviour |
 | KinopioPostman | XXXXX | XXXXX | XXXXX | This NPC has been removed and cannot be used |
 | KoopaNpc | N/A | N/A | N/A | This NPC cannot be talked to |
-| LuigiTalkNpc | GLE Global | GLE Global+ | GLE Global | The Event Functionality has been kept from the original game, and the GLE Global function has been added in addition |
+| [LuigiTalkNpc](#LuigiTalkNPC) | GLE Global | GLE Global+ | GLE Global | The Event Functionality has been kept from the original game, and the GLE Global function has been added in addition |
 | MameMuimuiAttackMan | Default | Default | GLE Global | The animations now use the [GLE's Global Animation Function](#Animations) |
 | Meister | GLE Global | GLE Global | GLE Global | This NPC uses all the GLE Global functions<br/>It's worth noting that none of the special behaviour from the original game are here, as this object was completely re-implemented |
 | Moc | GLE Global | GLE Global | GLE Global | This NPC uses all the GLE Global functions |
@@ -115,3 +115,32 @@ This table details how NPCs were affected by this GLE feature set.
 Gearmos have had all specific MSBF functionality removed (it was overwritten by the global functions since it was the largest set of functions)
 However, all the functionality that the gearmo would've had, is present in the Global Flow Function set.
 > *Note: As this is the case, you will need to replace the vanilla MSBF nodes completely, else the game will crash or freeze... Or softlock.*
+
+
+#### LuigiTalkNPC
+As of GLE-V2, you can now play as Luigi!
+
+There are a couple of different ways to play as Luigi:
+- Switch to Luigi by setting a [ChangeSceneListInfo](Stages#ChangeSceneListInfo) entry's player field entry to 1 (to force luigi) or 2 (to switch between bros).
+- Start the game as Luigi by setting the "*Player*" value in [GameSettings.bcsv](Game-Settings) to "Luigi".
+
+Luigi can also be used as an NPC, however, the object `LuigiIntrusively` does not spawn. Use `LuigiTalkNpc` instead.<br/>As an added bonus, Luigi's messages can be registered to cutscenes now.
+
+> *Note: LuigiTalkNpc needs an activated SW_APPEAR in order to spawn.*
+
+
+#### SuperDreamer
+As of GLE-V3, SuperDreamer is now operational, with a brand new Obj Arg 7.
+
+Obj Arg 7: Power Star Mask (int) determines which power stars turn to bronze when using this instance of SuperDreamer.
+- -1 = All Stars (default)
+- 0 = No Stars
+- 001 = Star 1
+- 002 = Star 2
+- 004 = Star 3
+- 008 = Star 4
+- 016 = Star 5
+- 032 = Star 6
+- 064 = Star 7
+- 128 = Star 8
+(You can add these together if you want more than just one star to turn to bronze)

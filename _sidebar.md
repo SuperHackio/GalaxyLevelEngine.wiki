@@ -56,7 +56,8 @@
   - [TogepinScorer](TogepinScorer)
   - *[All NPC Changes](NPC)*
     - [Caretaker](NPC#Caretaker)
-    - [SuperDreamer](NPC#Affected-NPCs)
+    - [LuigiTalkNpc](NPC#LuigiTalkNPC)
+    - [SuperDreamer](NPC#SuperDreamer)
     - [Message Flows](NPC#MSBF)
 
 - [Removed Objects](Removed-Objects-List)
