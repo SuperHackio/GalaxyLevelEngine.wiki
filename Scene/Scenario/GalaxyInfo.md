@@ -34,6 +34,7 @@ Most of the time, you will only need to increase the max number of particles tha
 However, because there are 2 number values, there are now 2 ParamXXInt values that would be needed in the BCSV. To maintain compatibility between GLE-V2 and GLE-V3, it was decided that Param01Int would be an optional field.
 - If Param01Int DOES **NOT** exist, Param00Int will change the Max Amount of Active Particles.
 - If Param01Int DOES exist, ParamooInt will change the Max Amount of Particles in Memory, and Param01Int will change the Max Amount of Active Particles.
+
 Again, this was done because most of the time you only would need to change the max number of active particles, and not the max amount of particles that can be in memory.
 
 The amount of memory that each particle will take is 276 (`0x114`) bytes. So to get the total amount of memory for particles, multiply the Max Amount of Particles in Memory by 276. This calculation is only useful if you need to calculate how much more RAM you need for the galaxy as a whole using the [HeapSizeExcept.bcsv](SystemDataTable#HeapSizeExcept).
