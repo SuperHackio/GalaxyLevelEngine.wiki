@@ -25,7 +25,9 @@ Pretty neat stuff here. Let me mention some use cases:
 - Can be abused to add more than 8 stars to levels (However, these additional stars will not appear on the *Scenario Select*)
 
 ## EffectSystem
-Added in GLE-V3, the EffectSystem entry will let you allow more particles to be added and rendered in the given galaxy at the same time. The function that handles this internally takes 2 arguments: (Listed in order, from top to bottom)
+Added in GLE-V3, the EffectSystem entry will let you allow more particles to be added and rendered in the given galaxy at the same time.<br/>**This entry is not required.** If you do not include it, the default values (taken from the original game) will be used.
+
+The function that handles this internally takes 2 arguments: (Listed in order, from top to bottom)
 - The max amount of particles that can be in memory at once. (Default 3072, `0xC00`)
 - The max amount of particles that can be active at once. (Default 256, `0x100`)
 
