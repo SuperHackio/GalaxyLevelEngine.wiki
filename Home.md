@@ -23,7 +23,7 @@ Below is a list of things that you should already know *before* using GLE (these
 - Know what `BCSV` files are, and how to edit them
 - Know what `MSBT` files are, and [how to edit NPC Dialogue](https://github.com/SunakazeKun/galaxymsbt)
 - Know what `MSBF` files are. You do not necessarily *need* to know how to edit them.
-- Knowledge on [Cutscenes](https://luma.aurumsmods.com/wiki/Cutscenes) is ***strongly recommended*** but technically not required.
+- Knowledge on **Cutscenes** is ***strongly recommended*** but technically not required.
 
 > *You can use Dolphin Emulator as well, but you should still learn to use a real Wii Console.
 
@@ -39,4 +39,4 @@ And here is a list of things that you don't *necessarily* need to know (though y
 
 ### Additional Resources
 - [SMG/2 Object Database](https://sunakazekun.github.io/galaxydatabase/) - The most important resource you'll want to have while editing
-- [Luma's Workshop Wiki](https://luma.aurumsmods.com/wiki) - It's got a lot of information about SMG/2 modding on it.
+- [Luma's Workshop Wiki](https://lumasworkshop.com/) - It's got a lot of information about SMG/2 modding on it.
