@@ -18,6 +18,10 @@ Coin Hungry Lumas have remained mostly unchanged. However, the changes that were
 
 # TicoFatStarPiece
 Starbit Hungry Lumas have recieved a complete overhaul and are now actually usable in levels!
+
+## ***VERY IMPORTANT NOTE:*** *Do **NOT** place multiple starbit hungry lumas close to each other!*
+### Because of how the shooting starbit mechanic works, you cannot place 2 starbit hungry lumas too close to each other. Please make sure there is at least enough space for mario to walk away and have the feeding layouts begin to vanish between starbit hungry lumas. If you do not do this, the camera might lock up until you walk away from all starbit lumas.
+
 | Field | Type | Status | Description |
 | :---: | :---: | :---: | ----- |
 | ObjArg0 | INT32 | NEW | Save Data ID. See [TicoFat SaveData](#TicoFat-Save-Data).<br/>If set to -1 this Hungry Luma will always respawn after the level is reloaded and will need to be fed again (like in Good Egg Galaxy).<br/>Format: `TicoFatStarPiece[%s_%d]` |
