@@ -58,6 +58,7 @@
     - [Caretaker](NPC#Caretaker)
     - [LuigiTalkNpc](NPC#LuigiTalkNPC)
     - [SuperDreamer](NPC#SuperDreamer)
+    - [Hungry Lumas](TicoFat)
     - [Message Flows](NPC#MSBF)
 
 - [Removed Objects](Removed-Objects-List)
