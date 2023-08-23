@@ -102,8 +102,8 @@ This table details how NPCs were affected by this GLE feature set.
 | Tico | GLE Global | GLE Global+ | N/A | The original event function was kept intact, even though it's useless. |
 | TicoBaby | N/A | N/A | N/A | This NPC cannot be talked to |
 | TicoBig | GLE Global | GLE Global | GLE Global | This NPC uses all the GLE Global functions |
-| TicoFatCoin | Default | Default | N/A | See [TicoFatCoin](TicoFatCoin) |
-| TicoFatStarPiece | N/A | Default | N/A | This NPC is broken and cannot be used |
+| TicoFatCoin | Default | Default | N/A | See the page for [TicoFat](TicoFat#TicoFatCoin) |
+| TicoFatStarPiece | N/A | Default | N/A | See the page for [TicoFat](TicoFat#TicoFatStarPiece) |
 | TicoRail | N/A | N/A | N/A | This NPC cannot be talked to |
 | TicoShop | Default | Default | N/A | This NPC remains unchanged by GLE |
 | TicoShopDice | Default | Default | N/A | This NPC remains unchanged by GLE |
@@ -132,7 +132,7 @@ Luigi can also be used as an NPC, however, the object `LuigiIntrusively` does no
 #### SuperDreamer
 As of GLE-V3, SuperDreamer is now operational, with a brand new Obj Arg 7.
 
-Obj Arg 7: Power Star Mask (int) determines which power stars turn to bronze when using this instance of SuperDreamer.
+Obj Arg 7: INT32 "Power Star Mask". Determines which power stars turn to bronze when using this instance of SuperDreamer.
 - -1 = All Stars (default)
 - 0 = No Stars
 - 001 = Star 1
@@ -143,4 +143,5 @@ Obj Arg 7: Power Star Mask (int) determines which power stars turn to bronze whe
 - 032 = Star 6
 - 064 = Star 7
 - 128 = Star 8
-(You can add these together if you want more than just one star to turn to bronze)
+
+(You can add these values together if you want more than just one star to turn to bronze. Ex: 003 = Stars 1 & 2)
