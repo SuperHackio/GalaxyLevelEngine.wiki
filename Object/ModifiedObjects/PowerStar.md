@@ -40,13 +40,13 @@ If you would like to add an additional colour, you can do that. The steps below 
 Here is an example of how you need to edit the image in the font. Note that the "Blank frame 4" requirement is not pictured for simplicity's sake.
 
 **Original**<br/>
-[[_Resources/images/PowerStarColor_Original.png]]
+![The original graphic](_Resources/images/PowerStarColor_Original.png)
 <br/>
 **Correctly Modified**<br/>
-[[_Resources/images/PowerStarColor_Correct.png]]
+![The correctly edited graphic](_Resources/images/PowerStarColor_Correct.png)
 <br/>
 ***INCORRECTLY MODIFIED***<br/>
-[[_Resources/images/PowerStarColor_Incorrect.png]]
+![The incorrectly edited graphic](_Resources/images/PowerStarColor_Incorrect.png)
 
 > *Note: These example images may not be correctly aligned so I recommend you make your own version if you want to use purple power stars.*
 
