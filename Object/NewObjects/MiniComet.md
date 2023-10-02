@@ -1,0 +1,2 @@
+This is purely to let users have a demo object that can be used to tell the player that comets have been unlocked.<br/>
+Has no collision, no Obj Args, etc. You can likely change the model and animations that go with it yourself.
