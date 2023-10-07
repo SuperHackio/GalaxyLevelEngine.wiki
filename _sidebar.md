@@ -51,7 +51,8 @@
   - [SceneChangeArea](SceneChangeArea)
   - [StaffRollDemoObj](StaffRollDemoObj)
   - [SuperSpinDriver](SuperSpinDriver)
-  - [TicoFatCoin](TicoFatCoin)
+  - [TicoFatCoin](TicoFat#TicoFatCoin)
+  - [TicoFatStarPiece](TicoFat#TicoFatStarPiece)
   - [TicoCoin](TicoCoin)
   - [TogepinScorer](TogepinScorer)
   - *[All NPC Changes](NPC)*
