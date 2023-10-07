@@ -29,6 +29,9 @@ Example: These flag names indicate that they belong to Race ID 1. The Race ID is
 ### Hubworld Events
 See [Hubworld Events](Hubworlds#Events)
 
+### Hungry Lumas
+See [Hungry Lumas](TicoFat)
+
 ## Optional Flags
 - `累積死亡回数` = a counter for how many times you have died on this save file. Recommended, as this value is displayed on the File Select. Set to 0.
 - `累積ゲームオーバー回数` = a counter for how many times you've Game Over'd. Set to 0.
