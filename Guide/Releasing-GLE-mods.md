@@ -3,8 +3,13 @@ Before releasing your GLE hack, you will need to ensure that you complete the re
 # Release Checklist
 - Make sure your hack works for [all 5 regions of SMG2](#region-support)
 - Make sure any additional code works for all 5 regions of SMG2
-- Have your hack translated into [all 12 Languages](#languages)
+- Do not include any unmodified SMG2 files
+- Have your hack translated into [all 12 Languages](#Languages), or [remap languages](#Language-Remap-Example) you don't have onto languages you do have.
 - **Make sure your hack runs on console through to 100% completion**
+- If you have AllCompleteMessage enabled, make sure the message successfully gets sent to the Wii Message Board
+
+Here are some optional suggestions.
+- Check all custom music for Copyright
 
 ## Region Support
 Some regions are not supported in certain versions of GLE.<br/>
@@ -37,3 +42,9 @@ Super Mario Galaxy 2 has **12 Localizations**.<br/>
 | Chinese | AsTradChinese | NTSC-W |
 
 > *Note: In vanilla SMG2, EuDutch just contained the same content that EuEnglish did.*
+
+### Language Remap Example
+Below is an example Riivolution patch that will remap British English over Dutch.
+```xml
+<folder external="LocalizeData/EuEnglish" disc="/LocalizeData/EuDutch" create="true"/>
+```
