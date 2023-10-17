@@ -3,8 +3,8 @@ Before releasing your GLE hack, you will need to ensure that you complete the re
 # Release Checklist
 - Make sure your hack works for [all 5 regions of SMG2](#region-support)
 - Make sure any additional code works for all 5 regions of SMG2
-- **Make sure your hack runs on console through to 100% completion**
 - Have your hack translated into [all 12 Languages](#languages)
+- **Make sure your hack runs on console through to 100% completion**
 
 ## Region Support
 Some regions are not supported in certain versions of GLE.<br/>
