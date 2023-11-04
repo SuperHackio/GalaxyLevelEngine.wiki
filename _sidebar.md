@@ -104,7 +104,7 @@
   - [HeapSizeExcept](SystemDataTable#HeapSizeExcept)
   - [HubworldEventDataTable](SystemDataTable#HubworldEventDataTable)
   - [HubworldStarReturnDataTable](SystemDataTable#HubworldStarReturnDataTable)
-  - [SavePointList](SystemDataTable#SavePointList)
+  - [SavePointList](SavePointList)
 
 </details>
 </p>
