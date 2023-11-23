@@ -1,6 +1,6 @@
 > *Note: This page only applies to Galaxy Level Engine Version 3 and up*
 
-QuickWarpArea is a handy area that lets you teleport the player to various locations in the galaxy. Unlike SceneChangeArea, QuickWarpArea is limited to the galaxy that you are currently in. It cannot change the galaxy that you're in.
+QuickWarpArea is a handy area that lets you teleport the player to various locations in the galaxy. Unlike [SceneChangeArea](SceneChangeArea), QuickWarpArea is limited to the galaxy that you are currently in. It cannot change the galaxy that you're in.
 
 | Field | Type | Status | Description |
 | :---: | :---: | :---: | ----- |
@@ -14,8 +14,10 @@ QuickWarpArea is a handy area that lets you teleport the player to various locat
 | ObjArg7 | INT32 | NEW | Range Operator. If set to something other than -1, defines the GeneralPos ID search end ID. This is inclusive.<br/>**THIS VALUE MUST BE GREATER THAN ObjArg0 AT ALL TIMES** |
 | GeneralPos | GeneralPos | NEW | The format for General Positions is `QuickWarpPos%d`. Replace %d with a number (Example: QuickWarpPos23) |
 
-
 > *Note: If the player enters a QuickWarpArea, but dies before the warp is completed, the QuickWarpArea effects will be cancelled, and the player will die.*
+
+> *Note: The max number of [SceneChangeArea](SceneChangeArea)'s and QuickWarpArea's that can be in a single level is 64.
+That means the total number of SceneChangeArea and the total number of QuickWarpArea combined cannot exceed 64. Any more and the game will crash.*
 
 ## Range Operator
 The Range Operator (ObjArg7) lets you teleport Mario to the nearest GeneralPos within a certain range of GeneralPos IDs.
