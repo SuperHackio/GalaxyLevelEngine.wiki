@@ -1,0 +1,1 @@
+Edited this to restore the ability for 1-UP mushrooms to move along paths. Nintendo tried to remove it, but left all the code for it intact. Nice!
