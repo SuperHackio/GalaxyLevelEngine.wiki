@@ -4,7 +4,7 @@ Four new Obj Args were added to allow further customization of Ice Skating minig
 | :---: | :---: | :---: | ----- |
 | ObjArg0 | INT32 |  | The score the player has to beat in order to complete the minigame.<br/>Default: 500 |
 | ObjArg1 | INT32 | Same as<br/>GLE-V2 | The time limit (in seconds) that the player has left to complete the challenge.<br/>This timer can optionally be cancelled after all available sequences have been used.<br/>Default: 40 |
-| ObjArg2 | INT32 | Same as<br/>GLE-V2<br/>***[REQUIRED]*** | Indicates which file in ObjectData to use. For example, set this to 1 to use ObjectData/MameMuimuiScorerLv1.arc, set to 2 to use ObjectData/MameMuimuiScorerLv2.arc, etc.<br/>This setting lets you have more than just 2 unique sets of Gummit sequences. |
+| ObjArg2 | INT32 | Same as<br/>GLE-V2<br/>***[REQUIRED]*** | Indicates which file in ObjectData to use. For example, set this to 1 to use `ObjectData/MameMuimuiScorerLv1.arc`, set to 2 to use `ObjectData/MameMuimuiScorerLv2.arc`, etc.<br/>This setting lets you have more than just 2 unique sets of Gummit sequences. |
 | ObjArg7 | BOOLEAN | Same as<br/>GLE-V2<br/>***[REQUIRED]*** | The Power Star Id that this object belongs to.<br/>This setting allows multiple ice skating challenges in the same galaxy. |
 
 A GLE ready MameMuimuiScorerLv1.arc is available for download. [Click Here](_Resources/GameTemplates/MameMuimuiScorerLv1.arc) to download it.<br/>If you want to change the number, make sure you change the archive's Root name as well. (This can be done with [WiiExplorer](https://github.com/SuperHackio/WiiExplorer))
