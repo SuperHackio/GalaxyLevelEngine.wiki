@@ -1,0 +1,1 @@
+Very minor fix to update the colour of the pipe before the [Hubworld Events](Hubworlds#Events) begin.
