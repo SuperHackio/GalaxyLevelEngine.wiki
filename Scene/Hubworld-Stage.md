@@ -87,4 +87,4 @@ Events have some special cases tied to them.
 As of GLE-V2, hubworld music works exactly like normal stage music. You can abuse BgmChangeArea and some [ScenarioSwitch](Objects#ScenarioSwitch) objects to change the music as you progress through the game.
 
 # Stars
-To make hubworld stars, use a [Power Star Mask](Power-Stars#power-star-masks).
+To make hubworld stars, use a [Power Star Mask](GalaxyInfo#power-star-masks).
