@@ -5,7 +5,7 @@ This file is in every map file, but not required. If a Zone doesn't have one, th
 | --- | :---: | --- |
 | Type | STRING | See the [Available Warps](#Available-Warps) table below. |
 | ScenarioNo | INT32 | The Scenario this row applies to.<br/>Set to **-1** to make it apply to all scenarios (unless there's another entry with a specific scenario to override with). |
-| Param00Int | INT32 | Index into the [ChangeSceneListInfo](#ChangeSceneListInfo) file. |
+| Param00Int | INT32 | Index into the [ChangeSceneListInfo](ChangeSceneListInfo) file. |
 
 ### Available Warps
 
