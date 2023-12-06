@@ -54,6 +54,7 @@ Super Mario Galaxy 2 is a game that was localized to 5 unique regions. When you 
 - NTSC-J = J
 - NTSC-K = K
 - NTSC-W = W
+
 In this guide, replace X with the letter of your region, and replace \<Y\> with the long form (the text on the left of the Equals sign in the list above)
 
 1. Create a new text file
