@@ -8,7 +8,7 @@ This object requires that a galaxy have a `ZoneInfo.arc` with a `ScenarioSwitch.
 | Property | Name | Description |
 | :---: | --- | --- |
 | Obj_Arg0 | Check Index | The index inside `ZoneInfo.arc/Stage/csv/ScenarioSwitch.bcsv` to use for checking game progress.<br/>For more information, see [Progress Checking](Progress-Checking). |
-| Obj_Arg1 | No *Deactivated* state | If set, the *Deactivated* state is not triggered.<br/>**-1** = Use *Deactivated* state. (Default)<br/>**0** = Disable *Deactivated* state. |
+| Obj_Arg1 | No *Deactivated* state | If set, the *Deactivated* state is not triggered.<br/>**-1** = Use *Deactivated* state. (Default)<br/>**1** = Disable *Deactivated* state. |
 | SW_A | Switch A | Optional. The switch to turn ON when the check passes, or OFF if it fails (and Obj_Arg1 is not set). |
 | SW_B | Switch B | Optional. The switch to turn OFF when the check passes, or ON if it fails (and Obj_Arg1 is not set). |
 
