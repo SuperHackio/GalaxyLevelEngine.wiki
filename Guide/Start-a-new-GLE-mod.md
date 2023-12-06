@@ -54,13 +54,13 @@ Super Mario Galaxy 2 is a game that was localized to 5 unique regions. When you 
 - NTSC-J = J
 - NTSC-K = K
 - NTSC-W = W
-In this guide, replace X with the letter of your region, and replace <Y> with the long form (the text on the left of the Equals sign in the list above)
+In this guide, replace X with the letter of your region, and replace \<Y\> with the long form (the text on the left of the Equals sign in the list above)
 
 1. Create a new text file
 2. Rename the text file to be one of the following formats: (For this example, the mod is named "SMG2: My Epic Adventure")
-    - Shorthand (SMG2MEA-<Y>)
-    - Expanded (SuperMarioGalaxy2MyEpicAdventure-<Y>, Not recommended)
-    - Condensed (SMG2_MyEpicAdventure-<Y>)
+    - Shorthand (SMG2MEA-\<Y\>)
+    - Expanded (SuperMarioGalaxy2MyEpicAdventure-\<Y\>, Not recommended)
+    - Condensed (SMG2_MyEpicAdventure-\<Y\>)
     - Regionalized Shorthand (SMG2MEA-SB4X01)
     - Regionalized Expanded (SuperMarioGalaxy2MyEpicAdventure-SB4X01, Not recommended)
     - Regionalized Condensed (SMG2_MyEpicAdventure-SB4X01)
