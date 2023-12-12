@@ -12,8 +12,8 @@ Coin Hungry Lumas have remained mostly unchanged. However, the changes that were
 | ObjArg2 | BOOLEAN | NEW | Always Respawn. If set to TRUE (1), this Hungry Luma will always respawn after the level is reloaded and will need to be fed again.<br/>Default is FALSE (0) |
 | ObjArg6 | INT32 | NEW | Information Message ID. See [InformationTicoFat](#InformationTicoFat).<br/>Default is -1 (which represents `InformationPlanet`) |
 | ObjArg7 | BOOLEAN | | Special Talking Camera. If set to TRUE, it will use the camera with the name `独自会話` when talked to.<br/>Default is FALSE |
+| SW_APPEAR | Switch | | **Use this instead of SW_AWAKE**.<br/>In vanilla, Hungry Lumas did not support appearance by switch properly. In GLE, if the luma has been already fed, activating SW_APPEAR will do nothing (instead of respawning the luma). |
 | SW_A | Switch | | Activates during the explosion caused after feeding it |
-| SW_AWAKE | Switch | | Use this **instead of SW_APPEAR** because this Luma is intended to be a static NPC and not a dynamically appearing one |
 | GroupId | Group | | Use this to link the Launch Star to the Hungry Luma. Set the GroupId on the Launch Star to be the same as this value |
 
 # TicoFatStarPiece
@@ -27,8 +27,8 @@ Starbit Hungry Lumas have recieved a complete overhaul and are now actually usab
 | ObjArg0 | INT32 | NEW | Save Data ID. See [TicoFat SaveData](#TicoFat-Save-Data).<br/>If set to -1 this Hungry Luma will always respawn after the level is reloaded and will need to be fed again (like in Good Egg Galaxy).<br/>Format: `TicoFatStarPiece[%s_%d]` |
 | ObjArg1 | INT32 | NEW | Requested Starbits. The number of requested Starbits.<br/>Default is 25 |
 | ObjArg6 | INT32 | NEW | Information Message ID. See [InformationTicoFat](#InformationTicoFat).<br/>Default is -1 (which represents `InformationGalaxy`)<br/>*Note that the message label in `SystemMessage.arc/InformationMessage.msbt` will need to be changed<br/>from `InformationRouteCreateTico` to `InformationGalaxy`* |
+| SW_APPEAR | Switch | | **Use this instead of SW_AWAKE**.<br/>In vanilla, Hungry Lumas did not support appearance by switch properly. In GLE, if the luma has been already fed, activating SW_APPEAR will do nothing (instead of respawning the luma). |
 | SW_A | Switch | NEW | Activates during the explosion caused after feeding it |
-| SW_AWAKE | Switch | NEW | Use this **instead of SW_APPEAR** because this Luma is intended to be a static NPC and not a dynamically appearing one |
 | GroupId | Group | NEW | Use this to link the Launch Star to the Hungry Luma. Set the GroupId on the Launch Star to be the same as this value |
 
 # Common
