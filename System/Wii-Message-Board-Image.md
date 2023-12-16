@@ -7,12 +7,12 @@ Currently, the GLE only supports the use of `AllCompleteImage.bin`.
 The text is inside *LocalizeData/\<Language>/MessageData/SystemMessage.arc*, in `WiiMessage.msbt`.
 
 Below is a list of information on what is and is not supported by the System:
-- The image *must* be `512`x`424` pixels in size
-- The image must not contain an embed color profile (image program dependent)
-- You can strip metadata off of the file to reduce it's size
+- The image must be 512x424 pixels in size
 - The image must be in JPEG format
 - The JPEG must be encoded with Huffman coding
-- The image program should use Baseline DCT encoding (Progressive and Optimized DCT weren't tested yet)
+- The image program must use Baseline DCT encoding (Progressive DCT isn't supported)
+- The image must not contain an embed color profile
+- You can strip metadata off of the file to reduce it's filesize
 - YCbCr 4:4:4 and everything below seem to work
 - Keep the resulting file (with or without metadata) below 150 kb
 
