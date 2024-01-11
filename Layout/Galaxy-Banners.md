@@ -13,7 +13,7 @@ The GLE also comes with 2 special filenames: `1UnknownGalaxy.bti` and `UnknownGa
 - 1UnknownGalaxy.bti: This is used when the galaxy is locked behind 1 star.
 - UnknownGalaxy.bti: This is used when the galaxy is locked behind any other star amount.
 
-As of GLE-V2, you may also create a special banner for a locked galaxy for use in tandem with a [GalaxyInfoArea](Objects#GalaxyInfoArea).<br/>The format for these special banners is `UnknownGalaxy_<GalaxyName>`, where you replace `<GalaxyName>` with the internal name of the galaxy.<br/>Example: `UnknownGalaxy_IslandFleetGalaxy`.<br/>A galaxy must have a matching MSBT label inside `/LocalizeData/<language>/MessageData/SystemMessage.arc/SystemMessage.msbt`. (`GalaxyName_UnknownGalaxy_IslandFleetGalaxy`, for example)
+As of GLE-V2, you may also create a special banner for a locked galaxy for use in tandem with a [GalaxyInfoArea](Objects#GalaxyInfoArea).<br/>The format for these special banners is `UnknownGalaxy_<GalaxyName>`, where you replace `<GalaxyName>` with the internal name of the galaxy.<br/>Example: `UnknownGalaxy_IslandFleetGalaxy`.<br/>A galaxy must have a matching MSBT label inside `/LocalizeData/<language>/MessageData/SystemMessage.arc/GalaxyName.msbt`. (`GalaxyName_UnknownGalaxy_IslandFleetGalaxy`, for example)
 
 > *Note: There can only be 1 special banner per galaxy.*
 
