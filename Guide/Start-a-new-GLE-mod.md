@@ -57,7 +57,7 @@ Super Mario Galaxy 2 is a game that was localized to 5 unique regions. When you 
 
 In this guide, replace X with the letter of your region, and replace \<Y\> with the long form (the text on the left of the Equals sign in the list above)
 
-1. Create a new text file
+1. Create a new text file inside the `riivolution` folder that is in your workspace.
 2. Rename the text file to be one of the following formats: (For this example, the mod is named "SMG2: My Epic Adventure")
     - Shorthand (SMG2MEA-\<Y\>)
     - Expanded (SuperMarioGalaxy2MyEpicAdventure-\<Y\>, Not recommended)
@@ -67,3 +67,63 @@ In this guide, replace X with the letter of your region, and replace \<Y\> with 
     - Regionalized Condensed (SMG2_MyEpicAdventure-SB4X01)
 3. Change the file extension to `.xml`
 4. Open the XML file in a text editor
+5. Inside the XML file, create a Riivolution XML for SMG2. Don't know what that means? Well you can just copy paste the text below instead... (remember to replace X with the region letter)
+```xml
+<wiidisc version="1">
+	<id game="SB4">
+		<region type="X"/>
+	</id>
+	<options>
+		<section name="SMG2: My Epic Adventure">
+			<option name="Enable">
+				<choice name="Enabled">
+					<patch id="smg2mea" />
+				</choice>
+			</option>
+		</section>
+	</options>
+	<patch id="smg2mea" root="/SMG2MEA">
+		<!-- Important! GLE Savegames are NOT compatible with vanilla SMG2 -->
+		<savegame external="SaveGame" clone="false" />
+
+		<folder external="AudioRes" disc="/AudioRes" create="true" />
+		<folder external="LayoutData" disc="/LayoutData" create="true" />
+		<folder external="ObjectData" disc="/ObjectData" create="true" />
+		<folder external="ParticleData" disc="/ParticleData" create="true" />
+		<folder external="StageData" disc="/StageData" create="true" />
+		<folder external="SystemData" disc="/SystemData" create="true" />
+
+		<folder external="LocalizeData" disc="/LocalizeData" create="true" />
+
+		<!-- GLE -->
+		<folder external="ScenarioData" disc="/ScenarioData" create="true" />
+
+               <!-- PASTE THE GLE CODE HERE -->
+    </patch>
+</wiidisc>
+```
+6. Once your XML is setup, you'll want to replace the `<!-- PASTE THE GLE CODE HERE -->` with the contents of Galaxy Level Engine. In the file you downloaded in step 1, there are several XML files. Choose the one that matches the region of your mod's XML and replace the above XML line with the contents of the GLE XML.
+7. Save your mod's XML file.
+
+Once you've done that, you're good to perform the "GLE Initialization Test".
+
+## Step 4: Perform the GLE Initialization Test
+What is the GLE Initialization test? Well, it's actually surprisingly simple, and will prove that you performed the setup correctly.
+
+1. Launch the game using your XML
+2. If the game passes the Wii Remote Strap screen, then you've made it to checkpoint 1.
+3. If the game shows the GLE's [LoadIcon](LoadIcon), then you've made it to checkpoint 2.
+4. If the game shows the Title Screen, then you've made it to checkpoint 3.
+5. You can now select a file. Create a new one and start it. If doing this restarts the Title Screen, then you've made it to the end of the GLE Initialization test!
+
+### I'm stuck at Checkpoint 1
+If your game does not proceed to show GLE's [LoadIcon](LoadIcon) after the strap screen concludes, it likely means that your Workspace folder is not setup correctly. Refer to [Preparing your Workspace](#step-2-preparing-your-workspace).
+
+### I'm stuck at Checkpoint 2
+If your game shows GLE's [LoadIcon](LoadIcon) but does not reach the Title Screen, this likely means that the game was unable to find a required file. If this happens, check the XML to ensure you typed the paths correctly. If you did type them all correctly, refer to [Preparing your Workspace](#step-2-preparing-your-workspace), or possibly [Download GLE](#step-1-download-gle).
+
+### I'm stuck at Checkpoint 3
+If your game makes it to the title screen, but selecting to play a file crashes, then I advise you to check to see if maybe you have mistakenly setup a [SavePointList](SavePointList) entry that cannot be warped to. If it can be warped to, then ensure you have registered the destination galaxy in your ScenarioData folder.
+
+# Chapter 2: What next?
+Congratulations if you made it this far without any issues. Galaxy Level Engine is now proven to be working properly (meaning only you can break things now) and is ready for use. If you're wondering where to go next, I recommend [Creating a new Galaxy](Create-a-new-GLE-Galaxy) and going from there.
