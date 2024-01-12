@@ -1,0 +1,2 @@
+Now uses `Path_Arg0` and `Path_Arg1` to determine the Camera ID and Camera Count respectively. This functions similar to Launch Stars (Actually, it functions exactly like them.... lol)
+Also this thing was starting the hubworld music too early sooo I had to remove that feature.
