@@ -27,6 +27,8 @@
 
 - Cosmic Cove 4 (Romp Comet): You move faster on a curved icy surface by combining skating with jumps instead of purely skating. Find yourself a good route to beat all the frozen Skeeters in time.
 
+- Ghostly Galaxy 3 (Hidden Star): Look for breakable rocks on the starting planet. One of them might not be that easy to reach...
+
 - Fearsome Fleet 4 (Hidden Star): You will find Star Chips in the following spots: 1) Inside the right Koopa Jr. Statue at the beginning of the level. 2) Inside the back Koopa Jr. Statue behind the first Launch Star. 3) In the 2nd section after the first Launch Star defeat the leftmost Undergrunt Gunner and use the appearing Blimp Fruit to get on top of the left moon where you will find the Star Chip. 4) Use the Sling Star on that moon to get to the other moon with a Star Chip on it. 5) After taking the 2nd Sling Star, shoot a Bullet Bill at the back-right Space Mine that's in your path. Collecting this Star Chip will make the Launch Star appear right next to you.
 
 - Dimension Zero 4: What can I say? It needs skill and patience
