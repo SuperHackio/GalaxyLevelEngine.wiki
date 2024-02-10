@@ -121,7 +121,7 @@ To do so, locate `LocalizeData/<Language>/MessageData/LayoutMessage.arc/LayoutMe
 The MSBT Label is `AllStarList_Title%d` where you replace the `%d` with a number. For example, `AllStarList_Title1` is the title of page 1, `AllStarList_Title2` is the title of page 2, etc. If no page title is specified, nothing will be displayed, so you don't need to make titles for every/any page if you don't want to.
 
 # Setting Default Pages (GLE-V3+)
-Inside a Galaxy's [GalaxyInfo](Stages#GalaxyInboBCSV), you can set a property called "PageNumber". You can then pick which AllStarList page you want to start with in this galaxy. For example, each hubworld can open the AllStarList to it's own page.
+Inside a Galaxy's [GalaxyInfo](Stages#GalaxyInfoBCSV), you can set a property called "PageNumber". You can then pick which AllStarList page you want to start with in this galaxy. For example, each hubworld can open the AllStarList to it's own page.
 
 Page 1 is the first page, with the last page being the same value as [MaxPages](#changing-the-amount-of-pages).<br/>Don't worry about setting a value that's not in range though, the GLE will clamp the value to a valid range for you.<br/>(Example, Max pages is 3. if you try to start on page 8, you'll be brought to page 3 instead.)
 
