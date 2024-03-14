@@ -29,7 +29,7 @@ STRING means that you input text here (these are of the `STRING` Data Type).
 | NoScenarioTitle | ON/OFF | If set, there will be no text shown during a ScenarioStarter fly-in. |
 | NoBootOut | SPECIAL | If set, collecting the associated star will not remove you from the level that you are currently in.<br/>See [NoBootOut Stars](#NoBootOut-Stars) for more information. |
 
-An empty template BCSV can be downloaded [here](Template-Files#ScenarioSettings).
+An empty template BCSV can be downloaded [here](_Resources/GameTemplates/ScenarioSettings).
 
 ## NoBootOut Stars
 NoBootOut Stars (often shortened to just "NBO Stars") are only available in GLE-V3 and onwards. These are special stars that do not remove you from the level you are currently in.
