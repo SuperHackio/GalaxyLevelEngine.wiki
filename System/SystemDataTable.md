@@ -27,7 +27,7 @@ Example: These flag names indicate that they belong to Race ID 1. The Race ID is
 > *Note: Even though the Japanese says it's for a Glider, it doesn't have to be used for a Glider.*
 
 ### Hubworld Events
-See [Hubworld Events](Hubworlds#Events)
+See [Hubworld Events](Hubworld-Stage#Events)
 
 ### Hungry Lumas
 See [Hungry Lumas](TicoFat)
