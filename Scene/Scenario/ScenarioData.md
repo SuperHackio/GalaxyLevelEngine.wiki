@@ -4,4 +4,4 @@ This BSCV remains mostly unchanged from vanilla SMG2. Here are a list of new fea
 > *Note: You still need to use the object GreenStar in the level editor.*
 - The **PowerStarType** field has a new type, "*Grand*". Use this to indicate Grand Stars.
 
-A BCSV with this field added for you can be downloaded [here](Template-Files#ScenarioData).
+A BCSV with this field added for you can be downloaded [here](_Resources/GameTemplates/ScenarioData.bcsv).
