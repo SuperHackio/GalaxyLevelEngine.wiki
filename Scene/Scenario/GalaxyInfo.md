@@ -9,6 +9,8 @@ Below is a table of the new fields and their purpose.
 | Param00Str | STRING | If **Type** is "Mask": The galaxy and scenario to use as the [Power Star Mask](#Power-Star-Masks).<br/>Example: `IslandFleetGalaxy 1` (The space is important).<br/>If **Type** is "SelectBgm": The BGM name of a song to play on the ScenarioSelect. Default is "BGM_SMG2_COURSESELECT02".<br/>If **Type** is "MinigameBgm": The BGM name of a song to play when a minigame begins. Default is "MBGM_MINI_GAME". |
 | Param01Int<br/>(Optional)| INT32 | Only used if **Type** is "EffectSystem". See the [EffectSystem](#EffectSystem) section below.<br/><br/>**This field may be left out of the BCSV if desired**. |
 
+A BCSV with a basic 8 star setup can be downloaded [here](_Resources/GameTemplates/GalaxyInfo.bcsv).
+
 > *Note: This BCSV supports full progress checks. Read [Progress Checking](Progress-Checking) for more information on what fields can be added.*
 
 ## Power Star Masks
