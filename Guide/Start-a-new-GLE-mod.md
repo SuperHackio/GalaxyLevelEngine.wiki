@@ -105,6 +105,18 @@ In this guide, replace X with the letter of your region, and replace \<Y\> with 
 6. Once your XML is setup, you'll want to replace the `<!-- PASTE THE GLE CODE HERE -->` with the contents of Galaxy Level Engine. In the file you downloaded in step 1, there are several XML files. Choose the one that matches the region of your mod's XML and replace the above XML line with the contents of the GLE XML.
 7. Save your mod's XML file.
 
+## Step 4: Adding the GLE required files
+With your XML in hand, it's time to let the game know that the files GLE requires are present in the filesystem.
+
+1. Create a new folder named after the value that you used for the `root=` in your XML file. ("SMG2MEA" in this example)
+2. You now need to copy the contents of the GLE version folder into the new folder. You should be copying folders with the following names:
+    - AudioRes
+    - LayoutData
+    - LocalizeData
+    - ObjectData
+    - ScenarioData
+> *Note: If your computer asks to replace files, you should replace them, or else GLE may not work!*
+
 Once you've done that, you're good to perform the "GLE Initialization Test".
 
 ## Step 4: Perform the GLE Initialization Test
