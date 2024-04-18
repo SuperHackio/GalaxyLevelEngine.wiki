@@ -11,6 +11,7 @@ GLE is not for beginner Galaxy Hackers as it requires more than zero knowledge o
 
 Below is a list of things that you should already know *before* using GLE (these are in no particular order):
 - [How to dump your SMG2 disc using your Wii console](https://wii.guide/dump-games.html)*
+- How to use Riivolution (and Riivolution XML files)
 - How to playtest the game on your Wii console*
 - [How to open archives](https://github.com/SuperHackio/WiiExplorer)
 - [How to open and edit levels](https://github.com/SunakazeKun/Whitehole-Despaghettification)
