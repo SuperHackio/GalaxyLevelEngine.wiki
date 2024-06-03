@@ -39,5 +39,5 @@ And here is a list of things that you don't *necessarily* need to know (though y
 
 
 ### Additional Resources
-- [SMG/2 Object Database](https://sunakazekun.github.io/galaxydatabase/) - The most important resource you'll want to have while editing
+- [SMG/2 Object Database](https://SMGCommunity.github.io/galaxydatabase/) - The most important resource you'll want to have while editing
 - [Luma's Workshop Wiki](https://lumasworkshop.com/) - It's got a lot of information about SMG/2 modding on it.
