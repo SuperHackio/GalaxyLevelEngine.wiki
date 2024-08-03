@@ -3,7 +3,7 @@ They come with unique features that only hubworlds have.<br/>
 As of GLE-V2, you can have multiple hubworlds.
 
 # Star Return Sequences
-Inside `/ObjectData/SystemData.arc`, is a BCSV under the name `HubworldStarReturnDataTable.bcsv`. This table allows you to specify a cutscene that will be played when you return with a Power Star from a level.
+Inside `/ObjectData/SystemDataTable.arc`, is a BCSV under the name `HubworldStarReturnDataTable.bcsv`. This table allows you to specify a cutscene that will be played when you return with a Power Star from a level.
 
 #### GalaxyName
 This is the name of the galaxy that this entry belongs to. (*Example: HubworldGalaxy*)
@@ -23,9 +23,9 @@ This is the name of the Demo that will be played. This is NOT the Sheet Name. Th
 
 # Events
 
-Inside `/ObjectData/SystemData.arc`, is a BCSV under the name `HubworldEventDataTable.bcsv`.<br/>
+Inside `/ObjectData/SystemDataTable.arc`, is a BCSV under the name `HubworldEventDataTable.bcsv`.<br/>
 The original Starship Mario event system has been thrown out in favour of a new one that relies only on Demos.<br/>
-You'll also need to add entries into the `GameEventValueTable.bcsv` (also in SystemData.arc) if you want the game to be able to play the cutscene, and save the fact that you've seen it.<br/>
+You'll also need to add entries into the `GameEventValueTable.bcsv` (also in SystemDataTable.arc) if you want the game to be able to play the cutscene, and save the fact that you've seen it.<br/>
 The entry for GameEventValueTable is as follows:
 
 - Set ValueName to `顔惑星イベント番号/X` where "X" is replaced with your EventNo (*Example:`顔惑星イベント番号/0` for Event Number 0*)
