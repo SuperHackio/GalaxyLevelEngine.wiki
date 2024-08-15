@@ -98,12 +98,12 @@
 - [Scene Changing](Scene-Changing)
 - [Wii Message Board Image](Wii-Message-Board-Image)
 - *SystemDataTable*
-  - [GalaxyOrderList](SystemDataTable#GalaxyOrderList)
+  - [GalaxyOrderList](AllStarList#galaxyorderlist)
   - [GameEventValueTable](SystemDataTable#GameEventValueTable)
-  - [GameSettings](SystemDataTable#GameSettings)
-  - [HeapSizeExcept](SystemDataTable#HeapSizeExcept)
-  - [HubworldEventDataTable](SystemDataTable#HubworldEventDataTable)
-  - [HubworldStarReturnDataTable](SystemDataTable#HubworldStarReturnDataTable)
+  - [GameSettings](Game-Settings)
+  - [HeapSizeExcept](404)
+  - [HubworldEventDataTable](Hubworld-Stage#events)
+  - [HubworldStarReturnDataTable](Hubworld-Stage#star-return-sequences)
   - [SavePointList](SavePointList)
 
 </details>
