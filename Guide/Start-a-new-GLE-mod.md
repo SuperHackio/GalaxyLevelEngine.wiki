@@ -44,6 +44,8 @@ With GLE in hand, it's time to prepare the workspace for your project.
     - Condensed (SMG2_MyEpicAdventure)
 3. Inside your Workspace Folder, create a new folder called `riivolution` (all lowercase)
 
+> *Note: For the rest of this guide, all folder paths are relative to your new workspace (unless otherwise specified).*
+
 ## Step 3: Making a Riivolution XML
 With your Workspace Folder at the ready, it's time to make the Riivolution XML. This is what players will use to play your mod, and what you'll be using to launch the mod for testing.
 
@@ -122,7 +124,7 @@ Once you've done that, you're good to perform the "GLE Initialization Test".
 ## Step 4: Perform the GLE Initialization Test
 What is the GLE Initialization test? Well, it's actually surprisingly simple, and will prove that you performed the setup correctly.
 
-1. Launch the game using your XML
+1. Launch the game using your XML (On Dolphin, you can Right Click your unedited ISO in the game list, and choose "Start with Riivolution Patches")
 2. If the game passes the Wii Remote Strap screen, then you've made it to checkpoint 1.
 3. If the game shows the GLE's [LoadIcon](LoadIcon), then you've made it to checkpoint 2.
 4. If the game shows the Title Screen, then you've made it to checkpoint 3.
