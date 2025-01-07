@@ -5,7 +5,7 @@ SavePointList.bcsv is a BCSV inside `/ObjectData/SystemDataTable.arc`. It's purp
 | id | BYTE | The ID of this Save point. This is what gets saved to your save file on your Wii/SD Card. Each entry needs a unique value. |
 | EntireLevelFlag | BYTE | Indicates if this entry can be activated anywhere in the provided galaxy. |
 
-The remaining BCSV fields are the same ones that the [ChangeSceneListInfo](Stages#ChangeSceneListInfo) uses, so read up on that for more information.
+The remaining BCSV fields are the same ones that the [ChangeSceneListInfo](ChangeSceneListInfo) uses, so read up on that for more information.
 
 This BCSV also supports full [Progress Checks](Progress-Checking), which let you enable/disable saving at these locations.
 
