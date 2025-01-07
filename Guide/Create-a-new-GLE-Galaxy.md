@@ -40,7 +40,7 @@ Rename the files:
 - TemplateGalaxyUseResource.arc -> MyNewGalaxyUseResource.arc
 - TemplateGalaxyZoneInfo.arc -> MyNewGalaxyZoneInfo.arc
 
-After these archives are renamed, open MyNewGalaxyLight.arc in [WiiExplorer](https://github.com/SuperHackio/WiiExplorer/Releases)<br/>
+After these archives are renamed, open MyNewGalaxyLight.arc in [WiiExplorer](https://github.com/SuperHackio/WiiExplorer/releases)<br/>
 Rename `TempalteGalaxyLight.bcsv` to `MyNewGalaxyLight.bcsv`, then save the archive.
 
 #### Step 2
