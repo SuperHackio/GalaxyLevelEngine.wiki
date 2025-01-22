@@ -121,7 +121,7 @@ With your XML in hand, it's time to let the game know that the files GLE require
 
 Once you've done that, you're good to perform the "GLE Initialization Test".
 
-## Step 4: Perform the GLE Initialization Test
+## Step 5: Perform the GLE Initialization Test
 What is the GLE Initialization test? Well, it's actually surprisingly simple, and will prove that you performed the setup correctly.
 
 1. Launch the game using your XML (On Dolphin, you can Right Click your unedited ISO in the game list, and choose "Start with Riivolution Patches")
