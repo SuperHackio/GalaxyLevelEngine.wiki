@@ -7,4 +7,4 @@ Below is a table containing the systems that use this file:
 
 | Name | Access | Description |
 | --- | :---: | --- |
-| [SceneChangeArea]() | Per-Zone | When you enter an instance of this area, this BCSV is accessed. The actual BCSV will be located in the same zone that the area is placed in.
+| [SceneChangeArea](SceneChangeArea) | Per-Zone | When you enter an instance of this area, this BCSV is accessed. The actual BCSV will be located in the same zone that the area is placed in.
