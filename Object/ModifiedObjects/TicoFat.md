@@ -9,7 +9,7 @@ Coin Hungry Lumas have remained mostly unchanged. However, the changes that were
 | :---: | :---: | :---: | ----- |
 | ObjArg0 | INT32 | NEW | Save Data ID. See [TicoFat SaveData](#TicoFat-Save-Data).<br/>Format: `TicoFatCoin[%s_%d]` |
 | ObjArg1 | INT32 | | Requested Coins. The number of requested Coins.<br/>Default is 5 |
-| ObjArg2 | BOOLEAN | NEW | Always Respawn. If set to TRUE (1), this Hungry Luma will always respawn after the level is reloaded and will need to be fed again.<br/>Default is FALSE (0) |
+| ObjArg2 | BOOLEAN | NEW | Always Respawn. If set to TRUE (0), this Hungry Luma will always respawn after the level is reloaded and will need to be fed again.<br/>Default is FALSE (-1) |
 | ObjArg6 | INT32 | NEW | Information Message ID. See [InformationTicoFat](#InformationTicoFat).<br/>Default is -1 (which represents `InformationPlanet`) |
 | ObjArg7 | BOOLEAN | | Special Talking Camera. If set to TRUE, it will use the camera with the name `独自会話` when talked to.<br/>Default is FALSE |
 | SW_APPEAR | Switch | | **Use this instead of SW_AWAKE**.<br/>In vanilla, Hungry Lumas did not support appearance by switch properly. In GLE, if the luma has been already fed, activating SW_APPEAR will do nothing (instead of respawning the luma). |
