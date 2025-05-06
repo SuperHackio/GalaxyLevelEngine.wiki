@@ -20,6 +20,7 @@
   <summary><b>Layouts</b></summary>
 
 - [AllStarList](AllStarList)
+- [Fonts](Fonts)
 - [Galaxy Banners](Galaxy-Banners)
 - [LoadIcon](LoadIcon)
 
