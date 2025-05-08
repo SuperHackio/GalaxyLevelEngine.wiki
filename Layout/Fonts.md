@@ -4,9 +4,12 @@ Galaxy Level Engine requires an additional sheet inside this font to support mor
 [Download here](_Resources/fonts/PictureFont.zip).
 
 ## MenuFont64.brfnt
+todo
+> provide version that contains all latin characters. Also link files from SMG1KOR and NSMBWJPN for additional japanese characters
+
 ## MenuFont96.brfnt
+todo
 > provide version that contains all latin characters
-> also link files from SMG1KOR and NSMBWJPN for additional japanese characters
 
 ## NumberFont.brfnt
 As of Galaxy Level Engine Version 4 a expanded NumberFont is mandatory. These are the sheets it contains:<br/>
@@ -19,4 +22,4 @@ This font requires no edits in order to work with Galaxy Level Engine. However t
 [Download here](_Resources/fonts/StaffFont18.zip).
 
 ## MessageFont26.brfnt
-> dont provide any version. Encourage users to not modify this font
+This font also requires no edits in order to work with Galaxy Level Engine.
