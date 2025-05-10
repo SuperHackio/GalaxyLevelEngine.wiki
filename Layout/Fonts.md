@@ -4,12 +4,26 @@ Galaxy Level Engine requires an additional sheet inside this font to support mor
 [Download here](_Resources/fonts/PictureFont.zip).
 
 ## MenuFont64.brfnt
-todo
-> provide version that contains all latin characters. Also link files from SMG1KOR and NSMBWJPN for additional japanese characters
+This font requires no edits in order to work with Galaxy Level Engine. However the available fonts in vanilla SMG2 only contain a limited character set, which makes it hard to create custom messages. Below is a version that contains a full latin character set:<br/>
+``` !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~```
+[Download here](_Resources/fonts/MenuFont64.zip).
+
+If you need a version of this font with some japanese characters, you can rip a file from Super Mario Galaxy (RMGE01, RMGJ01, RMGP01) which is located at ```Data Partition (0) > LayoutData > Font.arc > menufont64.brfnt``` (CRC32 checksum ```74387A0D```). This version contains the following characters:
+``` !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~¡ºÉÍéあいうえおかがきぎくぐけげこごさざしじすずせぜそぞただちぢっつづてでとどなにぬねのはばぱひびふぶぷへべぺほぼぽまみむめもゃやゅゆょよらりるれろわんアイオカキギクコゴサシジスズゼタチッテトドナブプヘマムャラリルレロンー```
+
+One version of this font with even more japanese characters can be found in New Super Mario Bros. Wii (SMNJ01) at ```Data Partition (0) > JP > Font > mj2d01_marioFont_64_IA4.brfnt``` (CRC32 checksum: ```8A1287B4```). It contains:
+``` !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~×…　ぁあぃいぅうぇえぉおかがきぎくぐけげこごさざしじすずせぜそぞただちぢっつづてでとどなにぬねのはばぱひびぴふぶぷへべぺほぼぽまみむめもゃやゅゆょよらりるれろゎわゐゑをんァアィイゥウェエォオカガキギクグケゲコゴサザシジスズセゼソゾタダチヂッツヅテデトドナニヌネノハバパヒビピフブプヘベペホボポマミムメモャヤュユョヨラリルレロヮワヰヱヲンヴヵヶー！＊０１２３４５６７８９```
+
+Make sure to rename the file to ```MenuFont64.brfnt``` before adding to Font.arc.
 
 ## MenuFont96.brfnt
-todo
-> provide version that contains all latin characters
+This font requires no edits in order to work with Galaxy Level Engine. However the available fonts in vanilla SMG2 only contain a limited character set, which makes it hard to create custom messages. Below is a version that contains a full latin character set:<br/>
+``` !'.0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz¡ºÉé```
+[Download here](_Resources/fonts/MenuFont96/MenuFont96.zip).
+
+There also is another version adding the japanese characters from Super Mario Galaxy 2 (SB4J01):
+``` !'.0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz¡ºÉéアイゴスタットプムルー```
+[Download here](_Resources/fonts/MenuFont96JPN/MenuFont96.zip).
 
 ## NumberFont.brfnt
 As of Galaxy Level Engine Version 4 a expanded NumberFont is mandatory. These are the sheets it contains:<br/>
