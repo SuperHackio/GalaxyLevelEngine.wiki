@@ -12,7 +12,7 @@ This section explains how SceneChangeArea works in GLE-V3.
 | ObjArg1 | INT32 | Same as<br/>GLE-V2 | Enables/Disables the capturing of the screen. May not be available depending on the chosen wipe.<br/>**-1** = Screen Capture enabled<br/>**0** = Screen Capture disabled |
 | ObjArg2 | INT32 | Same as<br/>GLE-V2 | The wipe animation to use when entering the area.<br/>**-1** = Fade to White<br/>**0** = Fade to Black<br/>**1** = Circle<br/>**2** = Mario head<br/>**3** = Bowser (Does not support Screen Capture)<br/>**4** = Game Over (Does not support Screen Capture) |
 | ObjArg3 | INT32 | Same as<br/>GLE-V2 | The amount of time it takes in frames for the entrance wipe to complete. (60 = 1 second)<br/>Wipe Types 3 (Bowser Head) and 4 (Game Over) are not supported. |
-| ObjArg6 | INT32 | NEW | Music fade time. Defaults to match ObjArg3, so this arg is simply an override. |
+| ObjArg6 | INT32 | NEW | Music fade time. Defaults to match ObjArg3, so this arg is simply an override.<br/> *Note: This feature is broken in GLE-V3. It has been fixed for GLE-V4.* |
 | ObjArg7 | BOOLEAN | NEW | Do not stop Stage Background music. **Use of this is not recommended**. |
 | SW_APPEAR | Switch Appear | | If used, the switch will need to be activated before the area can be used. |
 
