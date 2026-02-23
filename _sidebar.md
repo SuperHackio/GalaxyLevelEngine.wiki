@@ -1,4 +1,4 @@
-[[_Resources/Banner.png]]
+[[_Resources/Banner.PNG]]
 # [Galaxy Level Engine Wiki](home)
 
 > Note: This custom sidebar is for content not yet finished. Please use the above "Pages" dropdown for now.
