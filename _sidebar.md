@@ -112,7 +112,7 @@
 
 ---
 
-### [Template Hack Walkthroughs](Template-Hack-Walkthrough)
+### Template Hack Walkthroughs
 - [GLE-V2](Template-Hack-Walkthrough-GLE-V2)
 - [GLE-V3](Template-Hack-Walkthrough-GLE-V3)
 
