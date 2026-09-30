@@ -76,7 +76,7 @@ EventValueName%d is to be set to the name of the value to check, and EventValue%
 
 Example:<br/>
 Set EventValueName1 to `顔惑星イベント番号/0`, and set EventValue to 1.<br/>
-This will effectively check to see if the player has witnessed [Hubworld Event](Hubworlds#Events) 0.
+This will effectively check to see if the player has witnessed [Hubworld Event](Hubworld-Stage#Events) 0.
 
 ---
 
