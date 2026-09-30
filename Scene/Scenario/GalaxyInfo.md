@@ -22,7 +22,7 @@ Level1 star 3 has a mask of "Level2 4"<br/>
 This tells the game, that when you collect Level1 star 3, you are *actually* collecting Level2 star 4.
 
 Pretty neat stuff here. Let me mention some use cases:
-- This is **required** if you want to put a Power Star in a [Hubworld](Hubworlds) or [Non Stage](Non-Stages) stage.
+- This is **required** if you want to put a Power Star in a [Hubworld](Hubworld-Stage) or [Non Stage](Non-Stages) stage.
 - Useful if you want to use multiple map files
 - Can be abused to add more than 8 stars to levels (However, these additional stars will not appear on the *Scenario Select*)
 
